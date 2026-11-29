@@ -1,7 +1,11 @@
 {
-  "anchor_id": "2126689662744097111",
+  "anchor_id": "2126864919882867087",
   "last_full_scan_jst": "2026-11-29",
   "seen_ids": [
+    "2126864919882867087",
+    "2126813391159455959",
+    "2126737034266173589",
+    "2126693061598367923",
     "2126689662744097111",
     "2126686952472842344",
     "2126668164327165975",
@@ -300,6 +304,42 @@
     "2123415716561080438"
   ],
   "posts": [
+    {
+      "post_id": "2126864919882867087",
+      "text": "ジャパンカップネタと外国馬ネタまとめ",
+      "display_name": "坂崎ふれでぃ",
+      "username": "lunaticmonster",
+      "url": "https://x.com/lunaticmonster/status/2126864919882867087",
+      "image_url": "https://pbs.twimg.com/media/HYQhyC7bIAAk0i7.jpg?name=orig",
+      "first_seen": "2026-11-29T07:45:13.594679+00:00"
+    },
+    {
+      "post_id": "2126813391159455959",
+      "text": "80年前の君たちへ",
+      "display_name": "津夏なつな",
+      "username": "tunatu727",
+      "url": "https://x.com/tunatu727/status/2126813391159455959",
+      "image_url": "https://pbs.twimg.com/media/HYK5soKaoAABthA.jpg?name=orig",
+      "first_seen": "2026-11-29T07:45:13.594679+00:00"
+    },
+    {
+      "post_id": "2126737034266173589",
+      "text": "クレームに対応して再掲です",
+      "display_name": "こう１",
+      "username": "kou151",
+      "url": "https://x.com/kou151/status/2126737034266173589",
+      "image_url": "https://pbs.twimg.com/media/HYOwAZlaoAA2IwI.jpg?name=orig",
+      "first_seen": "2026-11-29T07:45:13.594679+00:00"
+    },
+    {
+      "post_id": "2126693061598367923",
+      "text": "画像付き投稿",
+      "display_name": "ゴゴゴ@c109　1日目東２ナ46b",
+      "username": "gogogorx",
+      "url": "https://x.com/gogogorx/status/2126693061598367923",
+      "image_url": "https://pbs.twimg.com/media/HYOIACJbAAAQE3H.jpg?name=orig",
+      "first_seen": "2026-11-29T07:45:13.594679+00:00"
+    },
     {
       "post_id": "2126689662744097111",
       "text": "約束の絵です。",
@@ -2513,42 +2553,6 @@
       "url": "https://x.com/indozou/status/2123991538980225115",
       "image_url": "https://pbs.twimg.com/media/HXnvCnabMAATyre.jpg?name=orig",
       "first_seen": "2026-11-22T23:41:16.244966+00:00"
-    },
-    {
-      "post_id": "2123989407908897221",
-      "text": "お化け屋敷で威嚇するクマリン",
-      "display_name": "はるみなまう",
-      "username": "uryuuminene18",
-      "url": "https://x.com/uryuuminene18/status/2123989407908897221",
-      "image_url": "https://pbs.twimg.com/media/HXns8mUbwAABScx.jpg?name=orig",
-      "first_seen": "2026-11-21T23:29:44.960002+00:00"
-    },
-    {
-      "post_id": "2123975353878335709",
-      "text": "☺️",
-      "display_name": "遊ハち",
-      "username": "nemone_2",
-      "url": "https://x.com/nemone_2/status/2123975353878335709",
-      "image_url": "https://pbs.twimg.com/media/HXngU93bUAAIPbo.jpg?name=orig",
-      "first_seen": "2026-11-21T23:29:44.960002+00:00"
-    },
-    {
-      "post_id": "2123966340323225683",
-      "text": "ショートマンガです",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2123966340323225683",
-      "image_url": "https://pbs.twimg.com/media/HXnX8pAaAAEPrOb.jpg?name=orig",
-      "first_seen": "2026-11-21T08:40:20.261772+00:00"
-    },
-    {
-      "post_id": "2123962134371701124",
-      "text": "前回のEXPOのモニタリングトークは\nこんな感じだったぞよ",
-      "display_name": "工藤 改@C109(水)西2か35ab",
-      "username": "aiueobaio5",
-      "url": "https://x.com/aiueobaio5/status/2123962134371701124",
-      "image_url": "https://pbs.twimg.com/media/HXnTJsCa4AAhIH0.jpg?name=orig",
-      "first_seen": "2026-11-21T23:29:44.960002+00:00"
     }
   ]
 }

@@ -1,7 +1,33 @@
 {
-  "anchor_id": "2128493633213243509",
-  "last_full_scan_jst": "2026-12-04",
+  "anchor_id": "2128784968822513815",
+  "last_full_scan_jst": "2026-12-05",
   "seen_ids": [
+    "2128784968822513815",
+    "2128865635556024603",
+    "2128853447495827605",
+    "2128822297117274450",
+    "2128817858742522049",
+    "2128806278227263566",
+    "2128802339129806981",
+    "2128799473237160251",
+    "2128794220215546165",
+    "2128791975033995423",
+    "2128791534086853011",
+    "2128783873366753334",
+    "2128781241759719502",
+    "2128776456952291598",
+    "2128776344750510235",
+    "2128771345270063546",
+    "2128764900944314663",
+    "2128399329652363686",
+    "2128753627192087008",
+    "2128707847227887655",
+    "2128686316762300809",
+    "2128685746567495991",
+    "2128685734479495263",
+    "2128672309158511038",
+    "2128625332739506481",
+    "2128504542291804518",
     "2128493633213243509",
     "2128470972621824336",
     "2128461015587405999",
@@ -20,7 +46,6 @@
     "2128413955097858051",
     "2128413934411788742",
     "2128402301262164076",
-    "2128399329652363686",
     "2128385280856166661",
     "2128323339567718760",
     "2128275577014722827",
@@ -428,6 +453,231 @@
     "2123415716561080438"
   ],
   "posts": [
+    {
+      "post_id": "2128865635556024603",
+      "text": "先駆者の絵です。",
+      "display_name": "堀出井靖水／新作漫画毎日投稿",
+      "username": "horideiyasumi",
+      "url": "https://x.com/horideiyasumi/status/2128865635556024603",
+      "image_url": "https://pbs.twimg.com/media/HYs_6LSb0AA4ivX.png?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128853447495827605",
+      "text": "猫ツリー",
+      "display_name": "にとりささみ",
+      "username": "nitorisasami",
+      "url": "https://x.com/nitorisasami/status/2128853447495827605",
+      "image_url": "https://pbs.twimg.com/media/HYs0xxsa4AARw3j.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128822297117274450",
+      "text": "逃げ",
+      "display_name": "うさちゃん組",
+      "username": "usachangm",
+      "url": "https://x.com/usachangm/status/2128822297117274450",
+      "image_url": "https://pbs.twimg.com/media/HYsYmLUaQAAAxsv.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128817858742522049",
+      "text": "猫と人間のマッチング",
+      "display_name": "pandania",
+      "username": "pandania0",
+      "url": "https://x.com/pandania0/status/2128817858742522049",
+      "image_url": "https://pbs.twimg.com/media/HYsUOvyaAAEBQqX.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128806278227263566",
+      "text": "絶対ですよマナミ評議会長ォ！！",
+      "display_name": "ミカヅキモ",
+      "username": "mikazukimo_4780",
+      "url": "https://x.com/mikazukimo_4780/status/2128806278227263566",
+      "image_url": "https://pbs.twimg.com/media/HYsKBTCaoAAXJn_.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128802339129806981",
+      "text": "新たな相棒と暴れ出すラティオス\n#ポケモンチャンピオンズ",
+      "display_name": "真鍋　陽",
+      "username": "manabe822",
+      "url": "https://x.com/manabe822/status/2128802339129806981",
+      "image_url": "https://pbs.twimg.com/media/HYsGbxNbEAAugTn.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128799473237160251",
+      "text": "画像付き投稿",
+      "display_name": "存在しない漫画の1コマbot",
+      "username": "noreal_koma",
+      "url": "https://x.com/noreal_koma/status/2128799473237160251",
+      "image_url": "https://pbs.twimg.com/media/HYsCcKabQAAjXiM.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128794220215546165",
+      "text": "映画紹介マンガ\n【PERFECT DAYS】",
+      "display_name": "大友しゅうま映画紹介",
+      "username": "ranpan21",
+      "url": "https://x.com/ranpan21/status/2128794220215546165",
+      "image_url": "https://pbs.twimg.com/media/HYr_D5RaAAAP-PO.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128791975033995423",
+      "text": "おもてたんとちがう",
+      "display_name": "オダワラハコネC108新刊委託中",
+      "username": "odawarahakone",
+      "url": "https://x.com/odawarahakone/status/2128791975033995423",
+      "image_url": "https://pbs.twimg.com/media/HYr8_V3bMAA6NQO.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128791534086853011",
+      "text": "画像付き投稿",
+      "display_name": "エイリアアアン1日目 西2 あ-32ab",
+      "username": "AlienAlienP",
+      "url": "https://x.com/AlienAlienP/status/2128791534086853011",
+      "image_url": "https://pbs.twimg.com/media/HYr7xbcboAEV6Ng.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128784968822513815",
+      "text": "画像付き投稿",
+      "display_name": "ゴゴゴ",
+      "username": "gogogorx",
+      "url": "https://x.com/gogogorx/status/2128784968822513815",
+      "image_url": "https://pbs.twimg.com/media/HYr2pQDbAAEf_hy.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128783873366753334",
+      "text": "自分の仕組みでわかるテレサ",
+      "display_name": "ジョンソンともゆき",
+      "username": "tomo_yuki2525",
+      "url": "https://x.com/tomo_yuki2525/status/2128783873366753334",
+      "image_url": "https://pbs.twimg.com/media/HYrjjHoasAAPRTB.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128781241759719502",
+      "text": "snsで出来たオタク友達が、どうにも一生の友達になりそうなお話🌷",
+      "display_name": "もしゃもぅ電子書籍発売中",
+      "username": "mosyamou",
+      "url": "https://x.com/mosyamou/status/2128781241759719502",
+      "image_url": "https://pbs.twimg.com/media/HYrzQQwbQAAguCt.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128776456952291598",
+      "text": "マジでかわいいなコイツ まとめ",
+      "display_name": "影山凌空@マンガ",
+      "username": "tatsunoko_777",
+      "url": "https://x.com/tatsunoko_777/status/2128776456952291598",
+      "image_url": "https://pbs.twimg.com/media/HYru5x0asAA5c2-.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128776344750510235",
+      "text": "今はマジでやめて",
+      "display_name": "津夏なつな",
+      "username": "tunatu727",
+      "url": "https://x.com/tunatu727/status/2128776344750510235",
+      "image_url": "https://pbs.twimg.com/media/HYK8JdfaMAAcrYC.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128771345270063546",
+      "text": "足蹴にする関係",
+      "display_name": "Pt",
+      "username": "hakkinnpt001",
+      "url": "https://x.com/hakkinnpt001/status/2128771345270063546",
+      "image_url": "https://pbs.twimg.com/media/HYrqGDraAAA4ixn.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128764900944314663",
+      "text": "イエーイ✌️\n今から美味しくいただいちゃいま～す♪",
+      "display_name": "あきら@クマウサ連載中",
+      "username": "damedame_ol",
+      "url": "https://x.com/damedame_ol/status/2128764900944314663",
+      "image_url": "https://pbs.twimg.com/media/HYrkYhlaEAAbU5n.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128753627192087008",
+      "text": "杏と冬服",
+      "display_name": "景都",
+      "username": "kate_jgk",
+      "url": "https://x.com/kate_jgk/status/2128753627192087008",
+      "image_url": "https://pbs.twimg.com/media/HYraIl7a4AAY1Pe.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128707847227887655",
+      "text": "ダークリンクと対峙するリンク君その②",
+      "display_name": "わさび",
+      "username": "legend7749",
+      "url": "https://x.com/legend7749/status/2128707847227887655",
+      "image_url": "https://pbs.twimg.com/media/HYqwRpQaMAAPxRv.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128686316762300809",
+      "text": "俺",
+      "display_name": "遊ハち",
+      "username": "nemone_2",
+      "url": "https://x.com/nemone_2/status/2128686316762300809",
+      "image_url": "https://pbs.twimg.com/media/HYqc68ca0AAgy-i.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128685746567495991",
+      "text": "起きて\n#会社と私生活",
+      "display_name": "金沢真之介",
+      "username": "koikanazawa",
+      "url": "https://x.com/koikanazawa/status/2128685746567495991",
+      "image_url": "https://pbs.twimg.com/media/HYoQgc4aoAAuJ7n.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128685734479495263",
+      "text": "喋った！\n#かみさまキツネとサラリーマン",
+      "display_name": "ヤシン",
+      "username": "Y_ashi_n",
+      "url": "https://x.com/Y_ashi_n/status/2128685734479495263",
+      "image_url": "https://pbs.twimg.com/media/HYqMkxtakAAYyIv.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128672309158511038",
+      "text": "50年後のコスプレイヤー\n#50年後の老人ホーム",
+      "display_name": "金沢真之介",
+      "username": "koikanazawa",
+      "url": "https://x.com/koikanazawa/status/2128672309158511038",
+      "image_url": "https://pbs.twimg.com/media/HYqPrW_bIAAZ3Ly.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128625332739506481",
+      "text": "赤い半纏",
+      "display_name": "津夏なつな",
+      "username": "tunatu727",
+      "url": "https://x.com/tunatu727/status/2128625332739506481",
+      "image_url": "https://pbs.twimg.com/media/HYK79udbYAA5_Q-.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
+    {
+      "post_id": "2128504542291804518",
+      "text": "More後付き合ってしばらく、恋愛感情一年生のデ茶\n昨年参加させていただいたアンソロジー寄稿作品の再録です。アンソロのテーマは「431話のその後」でした。\n最高の企画をありがとうございました！祝・アンソロ１周年＆More２周年🤝",
+      "display_name": "hk",
+      "username": "m_hk_a",
+      "url": "https://x.com/m_hk_a/status/2128504542291804518",
+      "image_url": "https://pbs.twimg.com/media/HYlX1YAaAAAY7vt.jpg?name=orig",
+      "first_seen": "2026-12-04T21:02:34.286104+00:00"
+    },
     {
       "post_id": "2128493633213243509",
       "text": "待てばよかった絵です。",
@@ -2452,231 +2702,6 @@
       "url": "https://x.com/onakapeko10/status/2125542246166782374",
       "image_url": "https://pbs.twimg.com/media/HX9xZtHbMAAmpDP.jpg?name=orig",
       "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125537982413513048",
-      "text": "画像付き投稿",
-      "display_name": "存在しない漫画の1コマbot",
-      "username": "noreal_koma",
-      "url": "https://x.com/noreal_koma/status/2125537982413513048",
-      "image_url": "https://pbs.twimg.com/media/HX9pi8mbgAE6P6G.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125533587726602577",
-      "text": "映画紹介マンガ\n【怪物】",
-      "display_name": "大友しゅうま映画紹介",
-      "username": "ranpan21",
-      "url": "https://x.com/ranpan21/status/2125533587726602577",
-      "image_url": "https://pbs.twimg.com/media/HX9piCwbAAA3UVb.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125528903506895293",
-      "text": "師弟対決　再掲",
-      "display_name": "ギンガム@おいでよ魔法少女村（不法占拠）",
-      "username": "Agamalgam",
-      "url": "https://x.com/Agamalgam/status/2125528903506895293",
-      "image_url": "https://pbs.twimg.com/media/HX9lOEwbcAAV0Zg.jpg?name=orig",
-      "first_seen": "2026-11-26T21:46:11.145034+00:00"
-    },
-    {
-      "post_id": "2125528179079274886",
-      "text": "中国さん、過去のことを騒ぐのはやめよう！",
-      "display_name": "スルメデラロチャ",
-      "username": "surumelock",
-      "url": "https://x.com/surumelock/status/2125528179079274886",
-      "image_url": "https://pbs.twimg.com/media/HX9khgAbMAA9Ydf.jpg?name=orig",
-      "first_seen": "2026-11-26T21:46:11.145034+00:00"
-    },
-    {
-      "post_id": "2125516875706851560",
-      "text": "メガヒードランは水無効の新特性！？いいえ、違います。\n#ポケモンチャンピオンズ",
-      "display_name": "真鍋　陽",
-      "username": "manabe822",
-      "url": "https://x.com/manabe822/status/2125516875706851560",
-      "image_url": "https://pbs.twimg.com/media/HX9aLHHaUAAV03Q.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125515649325646101",
-      "text": "#ガンダムSEEDFREEDOM",
-      "display_name": "森キノコ★11/29COMICCITY調査ファイルNo.00Ｋ13ab",
-      "username": "morikinoko8888",
-      "url": "https://x.com/morikinoko8888/status/2125515649325646101",
-      "image_url": "https://pbs.twimg.com/media/HX9ZOCYWYAATvX5.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125515253111026033",
-      "text": "「少しだけ自分を好きになれた話」その1",
-      "display_name": "しろやぎ秋吾",
-      "username": "siroyagishugo",
-      "url": "https://x.com/siroyagishugo/status/2125515253111026033",
-      "image_url": "https://pbs.twimg.com/media/HX9Y2qlakAAM1bg.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125515014983565373",
-      "text": "異形の初恋",
-      "display_name": "影山凌空@マンガ",
-      "username": "tatsunoko_777",
-      "url": "https://x.com/tatsunoko_777/status/2125515014983565373",
-      "image_url": "https://pbs.twimg.com/media/HX9Yo3JbMAA3tVh.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125513237706002911",
-      "text": "円香日記　無人島編\n#シャニマス",
-      "display_name": "きょうさる@一日目西あ73ab",
-      "username": "kyouen2",
-      "url": "https://x.com/kyouen2/status/2125513237706002911",
-      "image_url": "https://pbs.twimg.com/media/HX9W7uTboAAwvAz.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125502384109744504",
-      "text": "だっこしてもらえたモグラ",
-      "display_name": "はるみなまう",
-      "username": "uryuuminene18",
-      "url": "https://x.com/uryuuminene18/status/2125502384109744504",
-      "image_url": "https://pbs.twimg.com/media/HX9NFYCbkAAG4Lc.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125500329748005092",
-      "text": "相性バッチリ☆",
-      "display_name": "あきら@クマウサ連載中",
-      "username": "damedame_ol",
-      "url": "https://x.com/damedame_ol/status/2125500329748005092",
-      "image_url": "https://pbs.twimg.com/media/HX9LSDqa8AAS-lp.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125489703701127380",
-      "text": "お題箱より\nティティ",
-      "display_name": "ラピス",
-      "username": "na_tarapisu153",
-      "url": "https://x.com/na_tarapisu153/status/2125489703701127380",
-      "image_url": "https://pbs.twimg.com/media/HX9BnmxbIAEPjbe.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125428976546140571",
-      "text": "🤔",
-      "display_name": "遊ハち",
-      "username": "nemone_2",
-      "url": "https://x.com/nemone_2/status/2125428976546140571",
-      "image_url": "https://pbs.twimg.com/media/HX8KY6_a0AAAo7U.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125425788220825809",
-      "text": "テイエムオペラオーとアドマイヤベガの像のお話\nと和田竜二騎手のちょっとおもしろ話",
-      "display_name": "坂崎ふれでぃ",
-      "username": "lunaticmonster",
-      "url": "https://x.com/lunaticmonster/status/2125425788220825809",
-      "image_url": "https://pbs.twimg.com/media/HX8HI3-boAAhgOe.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125424252870697371",
-      "text": "かみさまキツネピックアップ！③\nシロ編\n#かみさまキツネとサラリーマン",
-      "display_name": "ヤシン",
-      "username": "Y_ashi_n",
-      "url": "https://x.com/Y_ashi_n/status/2125424252870697371",
-      "image_url": "https://pbs.twimg.com/media/HX7WaGgbgAAfkFz.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125424195526160442",
-      "text": "妖怪「さとり」。",
-      "display_name": "インド僧@2日目【B-11ab】/3日目【な15ab】",
-      "username": "indozou",
-      "url": "https://x.com/indozou/status/2125424195526160442",
-      "image_url": "https://pbs.twimg.com/media/HX8GCg8bwAAjesP.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125423571023679602",
-      "text": "東京コミコンでおめかしして好きな俳優に会いに行ったらなんかものすごいことになった(続)\n#東京大阪コミコンの思い出自慢",
-      "display_name": "からばく社12/13コミティア",
-      "username": "100nichigonoRT",
-      "url": "https://x.com/100nichigonoRT/status/2125423571023679602",
-      "image_url": "https://pbs.twimg.com/media/HX79fzcbQAADyCG.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125416787370234345",
-      "text": "燃えたことある人います？",
-      "display_name": "ネコミミ好き之助 火曜日 南2 a15ab",
-      "username": "tsukudasub",
-      "url": "https://x.com/tsukudasub/status/2125416787370234345",
-      "image_url": "https://pbs.twimg.com/media/HX7_TSiaMAA9CBv.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125409146292036012",
-      "text": "画像付き投稿",
-      "display_name": "スタジオソータ【公式】",
-      "username": "SOTA170317",
-      "url": "https://x.com/SOTA170317/status/2125409146292036012",
-      "image_url": "https://pbs.twimg.com/media/HX707mWbsAAlBV_.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125400228090335641",
-      "text": "おはにゃんにゃん",
-      "display_name": "ネコミミ好き之助 火曜日 南2 a15ab",
-      "username": "tsukudasub",
-      "url": "https://x.com/tsukudasub/status/2125400228090335641",
-      "image_url": "https://pbs.twimg.com/media/HX7wO1dagAE5Y6h.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125385017740386791",
-      "text": "画像付き投稿",
-      "display_name": "かねひさ和哉 Kazuya Kanehisa",
-      "username": "kane_hisa",
-      "url": "https://x.com/kane_hisa/status/2125385017740386791",
-      "image_url": "https://pbs.twimg.com/media/HX7iaCVbMAA7BAp.jpg?name=orig",
-      "first_seen": "2026-11-26T00:33:39.079340+00:00"
-    },
-    {
-      "post_id": "2125363835934511149",
-      "text": "何か事情がありそうな裸の王様",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2125363835934511149",
-      "image_url": "https://pbs.twimg.com/media/HXIMeeoacAAZnGt.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125356287131029541",
-      "text": "裏をかく",
-      "display_name": "伊東",
-      "username": "ito_44_3",
-      "url": "https://x.com/ito_44_3/status/2125356287131029541",
-      "image_url": "https://pbs.twimg.com/media/HWzdb4tbgAA0ZXH.png?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125344225877471375",
-      "text": "水曜日の育児漫画です\nやるな",
-      "display_name": "犬犬",
-      "username": "inu_eat_inu",
-      "url": "https://x.com/inu_eat_inu/status/2125344225877471375",
-      "image_url": "https://pbs.twimg.com/media/HX69Tm1aUAIdIVH.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
-    },
-    {
-      "post_id": "2125260022720696505",
-      "text": "ギャルの『イイコト』におびえるリンク君",
-      "display_name": "わさび",
-      "username": "legend7749",
-      "url": "https://x.com/legend7749/status/2125260022720696505",
-      "image_url": "https://pbs.twimg.com/media/HX5wbB_bQAAYY9K.jpg?name=orig",
-      "first_seen": "2026-11-25T14:41:30.777863+00:00"
     }
   ]
 }

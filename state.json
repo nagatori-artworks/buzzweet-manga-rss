@@ -1,8 +1,24 @@
 {
-  "anchor_id": "2129420811857711349",
-  "last_full_scan_jst": "2026-12-06",
+  "anchor_id": "2129586328933400771",
+  "last_full_scan_jst": "2026-12-07",
   "seen_ids": [
+    "2129586328933400771",
+    "2129546620601778592",
+    "2129531306623279173",
+    "2129524762296906011",
+    "2129524249115476314",
+    "2129518589644587326",
+    "2129518080812359822",
+    "2129516412008120430",
+    "2129515432550052346",
+    "2129512180810969118",
+    "2129502961395208575",
+    "2129499699488964931",
+    "2129499530324525451",
+    "2129484732820021434",
+    "2129456669050667451",
     "2129420811857711349",
+    "2129416513337860506",
     "2129412594108899737",
     "2129400162753921470",
     "2129393148686459020",
@@ -18,14 +34,17 @@
     "2129178049354903938",
     "2129171518043443588",
     "2129170779313254828",
+    "2129168979268980820",
     "2129168924348494146",
     "2129168924650680589",
     "2129161861128155155",
     "2129158134178750962",
     "2129153823159750891",
+    "2129146830823002237",
     "2129145576604520701",
     "2129140833148665985",
     "2129140484249702426",
+    "2129139478535037090",
     "2129138729466151267",
     "2129135897660752219",
     "2129027042092236871",
@@ -500,6 +519,141 @@
   ],
   "posts": [
     {
+      "post_id": "2129586328933400771",
+      "text": "変わらない絵です。",
+      "display_name": "堀出井靖水／新作漫画毎日投稿",
+      "username": "horideiyasumi",
+      "url": "https://x.com/horideiyasumi/status/2129586328933400771",
+      "image_url": "https://pbs.twimg.com/media/HY3PZkwaAAEcMJx.png?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129546620601778592",
+      "text": "円香日記　偶然編\n#シャニマス",
+      "display_name": "きょうさる@一日目西あ73ab",
+      "username": "kyouen2",
+      "url": "https://x.com/kyouen2/status/2129546620601778592",
+      "image_url": "https://pbs.twimg.com/media/HY2rPgwasAAos_z.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129531306623279173",
+      "text": "女児の告白",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2129531306623279173",
+      "image_url": "https://pbs.twimg.com/media/HYGGRrLbEAAYJ5B.png?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129524762296906011",
+      "text": "ご無沙汰すぎる従姉妹 敬語の距離感に",
+      "display_name": "福田ナオ絵C109(木)西1つ15a",
+      "username": "fukku7010gmail1",
+      "url": "https://x.com/fukku7010gmail1/status/2129524762296906011",
+      "image_url": "https://pbs.twimg.com/media/HY2WgFJacAATbRD.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129524249115476314",
+      "text": "画像付き投稿",
+      "display_name": "存在しない漫画の1コマbot",
+      "username": "noreal_koma",
+      "url": "https://x.com/noreal_koma/status/2129524249115476314",
+      "image_url": "https://pbs.twimg.com/media/HY2Ux7AbQAArddO.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129518589644587326",
+      "text": "配信者不在の出来事　再掲",
+      "display_name": "ギンガム@おいでよ魔法少女村（不法占拠）",
+      "username": "Agamalgam",
+      "url": "https://x.com/Agamalgam/status/2129518589644587326",
+      "image_url": "https://pbs.twimg.com/media/HY2RyCDbsAAFLr-.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129518080812359822",
+      "text": "シャーレで制服バトルが始まってしまうぞ！",
+      "display_name": "ミカヅキモ",
+      "username": "mikazukimo_4780",
+      "url": "https://x.com/mikazukimo_4780/status/2129518080812359822",
+      "image_url": "https://pbs.twimg.com/media/HY2RaBnaoAAW7n3.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129516412008120430",
+      "text": "今年はサンタが来ないかもしれないと思っている月村手毬",
+      "display_name": "エイリアアアン1日目 西2 あ-32ab",
+      "username": "AlienAlienP",
+      "url": "https://x.com/AlienAlienP/status/2129516412008120430",
+      "image_url": "https://pbs.twimg.com/media/HY2Pz38bAAII9iF.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129515432550052346",
+      "text": "お題箱より\nレイちゃん",
+      "display_name": "ラピス",
+      "username": "na_tarapisu153",
+      "url": "https://x.com/na_tarapisu153/status/2129515432550052346",
+      "image_url": "https://pbs.twimg.com/media/HY2O_02aEAAb-tz.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129512180810969118",
+      "text": "たぶん過去にご苦労された経験があったのであろうな",
+      "display_name": "西餅☆「メゾン",
+      "username": "harurock_mo",
+      "url": "https://x.com/harurock_mo/status/2129512180810969118",
+      "image_url": "https://pbs.twimg.com/media/HY2LdtEbEAAC9Jf.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129502961395208575",
+      "text": "「ちょっと怖い話」その430",
+      "display_name": "しろやぎ秋吾",
+      "username": "siroyagishugo",
+      "url": "https://x.com/siroyagishugo/status/2129502961395208575",
+      "image_url": "https://pbs.twimg.com/media/HY2Dp2VbMAA57h6.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129499699488964931",
+      "text": "？",
+      "display_name": "(((はげしい)))キーウィ@オカリナ講師のジャスティン",
+      "username": "Justin_ocarina",
+      "url": "https://x.com/Justin_ocarina/status/2129499699488964931",
+      "image_url": "https://pbs.twimg.com/media/HY2ArsQWoAA9jdd.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129499530324525451",
+      "text": "復ﾞ刻ﾞでﾞすﾞ！ﾞ！ﾞ！ﾞ！ﾞ！ﾞ",
+      "display_name": "うろで@C109東1ケ45ab(1日目)",
+      "username": "urode_210411",
+      "url": "https://x.com/urode_210411/status/2129499530324525451",
+      "image_url": "https://pbs.twimg.com/media/HY2Ag9pbAAA-hcl.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129484732820021434",
+      "text": "永遠に片思い",
+      "display_name": "魔木",
+      "username": "inknoshimi",
+      "url": "https://x.com/inknoshimi/status/2129484732820021434",
+      "image_url": "https://pbs.twimg.com/media/HY1zErSbgAApda2.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
+      "post_id": "2129456669050667451",
+      "text": "まずい！カフカのフォフォセンサーが反応してしまう！",
+      "display_name": "ゆめぎわ",
+      "username": "skgl_thx",
+      "url": "https://x.com/skgl_thx/status/2129456669050667451",
+      "image_url": "https://pbs.twimg.com/media/HY1ZchVbUAEZzo4.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
       "post_id": "2129420811857711349",
       "text": "鼻が利くギルド受付嬢",
       "display_name": "tenten",
@@ -507,6 +661,15 @@
       "url": "https://x.com/tentenchan2525/status/2129420811857711349",
       "image_url": "https://pbs.twimg.com/media/HY04l9JaUAAIETP.jpg?name=orig",
       "first_seen": "2026-12-06T13:46:14.029489+00:00"
+    },
+    {
+      "post_id": "2129416513337860506",
+      "text": "瓦礫に敗北する勇者",
+      "display_name": "わさび",
+      "username": "legend7749",
+      "url": "https://x.com/legend7749/status/2129416513337860506",
+      "image_url": "https://pbs.twimg.com/media/HY001ZLbEAAkXmP.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
     },
     {
       "post_id": "2129412594108899737",
@@ -644,6 +807,15 @@
       "first_seen": "2026-12-05T21:57:34.683637+00:00"
     },
     {
+      "post_id": "2129168979268980820",
+      "text": "#無言で我ながらかわいいと思う絵を載せる",
+      "display_name": "緒方",
+      "username": "mm_ogata_rkgk",
+      "url": "https://x.com/mm_ogata_rkgk/status/2129168979268980820",
+      "image_url": "https://pbs.twimg.com/media/HYxT3XqbkAAcIOU.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
       "post_id": "2129168924650680589",
       "text": "健脚の平成オタク",
       "display_name": "伊東",
@@ -689,6 +861,15 @@
       "first_seen": "2026-12-05T21:57:34.683637+00:00"
     },
     {
+      "post_id": "2129146830823002237",
+      "text": "風紀を守るクールな同級生ちゃん",
+      "display_name": "球体X",
+      "username": "Kyutai_X",
+      "url": "https://x.com/Kyutai_X/status/2129146830823002237",
+      "image_url": "https://pbs.twimg.com/media/HYw_wdeaMAA8_tt.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
+    },
+    {
       "post_id": "2129145576604520701",
       "text": "2ページ猫漫画「しっぽが見えてるよ」",
       "display_name": "湊文『猫の菊ちゃん』",
@@ -714,6 +895,15 @@
       "url": "https://x.com/siroyagishugo/status/2129140484249702426",
       "image_url": "https://pbs.twimg.com/media/HYw5_FpaMAA85_t.jpg?name=orig",
       "first_seen": "2026-12-05T21:57:34.683637+00:00"
+    },
+    {
+      "post_id": "2129139478535037090",
+      "text": "#ガンダムSEEDFREEDOM",
+      "display_name": "森キノコ★12/6ガタケっと新潟コミティア欠席",
+      "username": "morikinoko8888",
+      "url": "https://x.com/morikinoko8888/status/2129139478535037090",
+      "image_url": "https://pbs.twimg.com/media/HYw5EsFXYAAe88k.jpg?name=orig",
+      "first_seen": "2026-12-06T21:59:04.647894+00:00"
     },
     {
       "post_id": "2129138729466151267",
@@ -2577,177 +2767,6 @@
       "url": "https://x.com/ito_44_3/status/2126269828910497855",
       "image_url": "https://pbs.twimg.com/media/HYGElF7aUAAO-oE.png?name=orig",
       "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126269819905523783",
-      "text": "王様ゲーム\n#学マスFA",
-      "display_name": "かどくら",
-      "username": "kado_kura",
-      "url": "https://x.com/kado_kura/status/2126269819905523783",
-      "image_url": "https://pbs.twimg.com/media/HYIGLSKbYAA4OnZ.jpg?name=orig",
-      "first_seen": "2026-11-28T17:01:48.553453+00:00"
-    },
-    {
-      "post_id": "2126262758320824338",
-      "text": "画像付き投稿",
-      "display_name": "存在しない漫画の1コマbot",
-      "username": "noreal_koma",
-      "url": "https://x.com/noreal_koma/status/2126262758320824338",
-      "image_url": "https://pbs.twimg.com/media/HYH-RbXbwAAA_GR.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126261521923944872",
-      "text": "円香日記　記憶喪失編",
-      "display_name": "きょうさる@一日目西あ73ab",
-      "username": "kyouen2",
-      "url": "https://x.com/kyouen2/status/2126261521923944872",
-      "image_url": "https://pbs.twimg.com/media/HYH_gZ4bgAAlEir.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126255171185557641",
-      "text": "画像付き投稿",
-      "display_name": "六作＠１日目東7 Ａ17ab",
-      "username": "6sakuu",
-      "url": "https://x.com/6sakuu/status/2126255171185557641",
-      "image_url": "https://pbs.twimg.com/media/HYH5ztJaUAAE3r6.jpg?name=orig",
-      "first_seen": "2026-11-28T23:48:28.478349+00:00"
-    },
-    {
-      "post_id": "2126240493117886913",
-      "text": "#ガンダムSEEDFREEDOM",
-      "display_name": "森キノコ★11/29COMICCITY調査ファイルNo.00Ｋ13ab",
-      "username": "morikinoko8888",
-      "url": "https://x.com/morikinoko8888/status/2126240493117886913",
-      "image_url": "https://pbs.twimg.com/media/HYHsdf5XAAAmKyE.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126239821295436132",
-      "text": "塩対応と罰ゲーム「点数勝負」\n1/2",
-      "display_name": "ホリリオト",
-      "username": "rierioto",
-      "url": "https://x.com/rierioto/status/2126239821295436132",
-      "image_url": "https://pbs.twimg.com/media/HYHr2PAaYAAeg4h.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126234684497756603",
-      "text": "九分九厘、杞憂",
-      "display_name": "Pt",
-      "username": "hakkinnpt001",
-      "url": "https://x.com/hakkinnpt001/status/2126234684497756603",
-      "image_url": "https://pbs.twimg.com/media/HYHm10HbQAI2tbk.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126228189353812353",
-      "text": "カムバック信頼",
-      "display_name": "セントラルド熊",
-      "username": "4RewJJOmWiLzR7L",
-      "url": "https://x.com/4RewJJOmWiLzR7L/status/2126228189353812353",
-      "image_url": "https://pbs.twimg.com/media/HYHg30lacAA0uM4.png?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126227666596733334",
-      "text": "LINEスタンプ審査中…（これは没案）",
-      "display_name": "にとりささみ",
-      "username": "nitorisasami",
-      "url": "https://x.com/nitorisasami/status/2126227666596733334",
-      "image_url": "https://pbs.twimg.com/media/HYHgcC9bEAAOgGv.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126226205787750744",
-      "text": "叫ばないで行けたンジュ\n#絵ンジュ",
-      "display_name": "はるみなまう",
-      "username": "uryuuminene18",
-      "url": "https://x.com/uryuuminene18/status/2126226205787750744",
-      "image_url": "https://pbs.twimg.com/media/HYHfRlDa8AAWAiY.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126218320227774945",
-      "text": "小さくなったロスモンティス",
-      "display_name": "ラピス",
-      "username": "na_tarapisu153",
-      "url": "https://x.com/na_tarapisu153/status/2126218320227774945",
-      "image_url": "https://pbs.twimg.com/media/HYHYSrSa4AAFm8f.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126216288595046876",
-      "text": "だいじょうぶしてっ\n#にじさんじバスターズ",
-      "display_name": "今日の晩ご飯は",
-      "username": "batutenbatubatu",
-      "url": "https://x.com/batutenbatubatu/status/2126216288595046876",
-      "image_url": "https://pbs.twimg.com/media/HYHWcesaQAAeL64.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126186008890814724",
-      "text": "#ウマ娘",
-      "display_name": "森キノコ★11/29COMICCITY調査ファイルNo.00Ｋ13ab",
-      "username": "morikinoko8888",
-      "url": "https://x.com/morikinoko8888/status/2126186008890814724",
-      "image_url": "https://pbs.twimg.com/media/HYG66HhWUAAA6Pg.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126157331646095569",
-      "text": "よろしくお願いします",
-      "display_name": "しばひろ",
-      "username": "hirokokokoron",
-      "url": "https://x.com/hirokokokoron/status/2126157331646095569",
-      "image_url": "https://pbs.twimg.com/media/HYGg0sibYAAwNOD.jpg?name=orig",
-      "first_seen": "2026-11-28T17:01:48.553453+00:00"
-    },
-    {
-      "post_id": "2126155974381846901",
-      "text": "ミッション",
-      "display_name": "キュルZ",
-      "username": "kyuryuZ",
-      "url": "https://x.com/kyuryuZ/status/2126155974381846901",
-      "image_url": "https://pbs.twimg.com/media/HYGfPbSaQAA387D.jpg?name=orig",
-      "first_seen": "2026-11-27T14:08:35.126367+00:00"
-    },
-    {
-      "post_id": "2126154103613194288",
-      "text": "野球バカ",
-      "display_name": "かめの まくら",
-      "username": "mkr0089",
-      "url": "https://x.com/mkr0089/status/2126154103613194288",
-      "image_url": "https://pbs.twimg.com/media/HYGd4WRawAAR7gP.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126150101790015921",
-      "text": "イノシシ拾った話（0/3）",
-      "display_name": "おおのこうすけ",
-      "username": "kousuke_oono",
-      "url": "https://x.com/kousuke_oono/status/2126150101790015921",
-      "image_url": "https://pbs.twimg.com/media/HYGaPwpbAAAEBv_.jpg?name=orig",
-      "first_seen": "2026-11-27T14:08:35.126367+00:00"
-    },
-    {
-      "post_id": "2126149029822099762",
-      "text": "かみさまキツネピックアップ！⑤\nスミハチ編　1/2\n#かみさまキツネとサラリーマン",
-      "display_name": "ヤシン",
-      "username": "Y_ashi_n",
-      "url": "https://x.com/Y_ashi_n/status/2126149029822099762",
-      "image_url": "https://pbs.twimg.com/media/HYFibygbAAAB3Ao.jpg?name=orig",
-      "first_seen": "2026-11-27T22:47:46.375992+00:00"
-    },
-    {
-      "post_id": "2126149012113821901",
-      "text": "珍しく\n#会社と私生活",
-      "display_name": "金沢真之介",
-      "username": "koikanazawa",
-      "url": "https://x.com/koikanazawa/status/2126149012113821901",
-      "image_url": "https://pbs.twimg.com/media/HYEbhBkasAAcBNL.jpg?name=orig",
-      "first_seen": "2026-11-27T14:08:35.126367+00:00"
     }
   ]
 }

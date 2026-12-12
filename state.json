@@ -1,9 +1,17 @@
 {
-  "anchor_id": "2131415525620396111",
+  "anchor_id": "2131578668577390992",
   "last_full_scan_jst": "2026-12-12",
   "seen_ids": [
+    "2131578668577390992",
+    "2131569731471597664",
+    "2131548038162452484",
+    "2131526415413903690",
+    "2131516879885750702",
+    "2131509339571753368",
     "2131415525620396111",
     "2131397937217613850",
+    "2131385806824857603",
+    "2131354751459905943",
     "2131347195643429307",
     "2131345765541003569",
     "2131343249688158637",
@@ -680,6 +688,60 @@
   ],
   "posts": [
     {
+      "post_id": "2131578668577390992",
+      "text": "想定外のマキマ",
+      "display_name": "tenten",
+      "username": "tentenchan2525",
+      "url": "https://x.com/tentenchan2525/status/2131578668577390992",
+      "image_url": "https://pbs.twimg.com/media/HZTjPabbcAAFQUm.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131569731471597664",
+      "text": "50年後のコミケ戦士\nコミックスはこちら\nhttps://amzn.asia/d/06ecxDrP\nhttps://www.amazon.co.jp/dp/4040767527?ref=cm_sw_r_ffobk_cp_ud_dp_17P10317EJJSFDJMYD0M&ref_=cm_sw_r_ffobk_cp_ud_dp_17P10317EJJSFDJMYD0M&social_share=cm_sw_r_ffobk_cp_ud_dp_17P10317EJJSFDJMYD0M&bestFormat=true",
+      "display_name": "金沢真之介",
+      "username": "koikanazawa",
+      "url": "https://x.com/koikanazawa/status/2131569731471597664",
+      "image_url": "https://pbs.twimg.com/media/HZQsHrUagAADPRH.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131548038162452484",
+      "text": "#今年も残りわずかなので今年一番伸びた絵を貼る\nこれ",
+      "display_name": "赤信号わたる",
+      "username": "GoAkashin",
+      "url": "https://x.com/GoAkashin/status/2131548038162452484",
+      "image_url": "https://pbs.twimg.com/media/HZTHoapbsAAN1PA.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131526415413903690",
+      "text": "賢者ダンス",
+      "display_name": "津夏なつな",
+      "username": "tunatu727",
+      "url": "https://x.com/tunatu727/status/2131526415413903690",
+      "image_url": "https://pbs.twimg.com/media/HZSz-gHbMAAKosF.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131516879885750702",
+      "text": "歳月などオタクの前では無意味",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2131516879885750702",
+      "image_url": "https://pbs.twimg.com/media/HZLIplKbsAE2Hx3.png?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131509339571753368",
+      "text": "スイーツ",
+      "display_name": "若林稔弥Toshiya Wakabayashi",
+      "username": "sankakujougi",
+      "url": "https://x.com/sankakujougi/status/2131509339571753368",
+      "image_url": "https://pbs.twimg.com/media/HYx1ooIbwAAQr2Z.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
       "post_id": "2131415525620396111",
       "text": "🐢",
       "display_name": "ナガノ",
@@ -696,6 +758,24 @@
       "url": "https://x.com/horideiyasumi/status/2131397937217613850",
       "image_url": "https://pbs.twimg.com/media/HZQ-hwtaEAEcKCe.png?name=orig",
       "first_seen": "2026-12-11T23:46:52.806281+00:00"
+    },
+    {
+      "post_id": "2131385806824857603",
+      "text": "ねこおじ。\n寒がりだけど着なくて済むなら着たくない人⛄️",
+      "display_name": "やじま@ねこおじ7",
+      "username": "yajima_en",
+      "url": "https://x.com/yajima_en/status/2131385806824857603",
+      "image_url": "https://pbs.twimg.com/media/HZQ0FwTaoAAoB3V.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
+    },
+    {
+      "post_id": "2131354751459905943",
+      "text": "まねっこしたかったリトルマム",
+      "display_name": "chick(ひよきち)",
+      "username": "chick_most",
+      "url": "https://x.com/chick_most/status/2131354751459905943",
+      "image_url": "https://pbs.twimg.com/media/HZQX05saAAAykkT.jpg?name=orig",
+      "first_seen": "2026-12-12T14:57:29.557606+00:00"
     },
     {
       "post_id": "2131347195643429307",
@@ -2855,78 +2935,6 @@
       "username": "damedame_ol",
       "url": "https://x.com/damedame_ol/status/2128764900944314663",
       "image_url": "https://pbs.twimg.com/media/HYrkYhlaEAAbU5n.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128753627192087008",
-      "text": "杏と冬服",
-      "display_name": "景都",
-      "username": "kate_jgk",
-      "url": "https://x.com/kate_jgk/status/2128753627192087008",
-      "image_url": "https://pbs.twimg.com/media/HYraIl7a4AAY1Pe.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128707847227887655",
-      "text": "ダークリンクと対峙するリンク君その②",
-      "display_name": "わさび",
-      "username": "legend7749",
-      "url": "https://x.com/legend7749/status/2128707847227887655",
-      "image_url": "https://pbs.twimg.com/media/HYqwRpQaMAAPxRv.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128686316762300809",
-      "text": "俺",
-      "display_name": "遊ハち",
-      "username": "nemone_2",
-      "url": "https://x.com/nemone_2/status/2128686316762300809",
-      "image_url": "https://pbs.twimg.com/media/HYqc68ca0AAgy-i.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128685746567495991",
-      "text": "起きて\n#会社と私生活",
-      "display_name": "金沢真之介",
-      "username": "koikanazawa",
-      "url": "https://x.com/koikanazawa/status/2128685746567495991",
-      "image_url": "https://pbs.twimg.com/media/HYoQgc4aoAAuJ7n.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128685734479495263",
-      "text": "喋った！\n#かみさまキツネとサラリーマン",
-      "display_name": "ヤシン",
-      "username": "Y_ashi_n",
-      "url": "https://x.com/Y_ashi_n/status/2128685734479495263",
-      "image_url": "https://pbs.twimg.com/media/HYqMkxtakAAYyIv.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128672309158511038",
-      "text": "50年後のコスプレイヤー\n#50年後の老人ホーム",
-      "display_name": "金沢真之介",
-      "username": "koikanazawa",
-      "url": "https://x.com/koikanazawa/status/2128672309158511038",
-      "image_url": "https://pbs.twimg.com/media/HYqPrW_bIAAZ3Ly.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128625332739506481",
-      "text": "赤い半纏",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2128625332739506481",
-      "image_url": "https://pbs.twimg.com/media/HYK79udbYAA5_Q-.jpg?name=orig",
-      "first_seen": "2026-12-04T21:02:34.286104+00:00"
-    },
-    {
-      "post_id": "2128504542291804518",
-      "text": "More後付き合ってしばらく、恋愛感情一年生のデ茶\n昨年参加させていただいたアンソロジー寄稿作品の再録です。アンソロのテーマは「431話のその後」でした。\n最高の企画をありがとうございました！祝・アンソロ１周年＆More２周年🤝",
-      "display_name": "hk",
-      "username": "m_hk_a",
-      "url": "https://x.com/m_hk_a/status/2128504542291804518",
-      "image_url": "https://pbs.twimg.com/media/HYlX1YAaAAAY7vt.jpg?name=orig",
       "first_seen": "2026-12-04T21:02:34.286104+00:00"
     }
   ]

@@ -1,14 +1,28 @@
 {
-  "anchor_id": "2132867048011424055",
-  "last_full_scan_jst": "2026-12-16",
+  "anchor_id": "2133034390955684049",
+  "last_full_scan_jst": "2026-12-17",
   "seen_ids": [
+    "2133034390955684049",
+    "2133006455230046587",
+    "2132998876911354156",
+    "2132994651275853846",
+    "2132966431788814559",
+    "2132873621442093445",
     "2132867048011424055",
     "2132851038973809010",
+    "2132843115807719860",
+    "2132841296285102432",
+    "2132807918039024016",
     "2132806193186013351",
+    "2132805452278951979",
+    "2132801986064163073",
+    "2132801817230893180",
     "2132792794179846511",
     "2132785739884814478",
+    "2132779559645057190",
     "2132775130921410968",
     "2132775061476319613",
+    "2132770140844662949",
     "2132767017694580839",
     "2132765425796853925",
     "2132764632154780153",
@@ -806,6 +820,60 @@
   ],
   "posts": [
     {
+      "post_id": "2133034390955684049",
+      "text": "画像付き投稿",
+      "display_name": "𝐴𝑣𝑒𝑛𝑡𝑎𝑑𝑜𝑟",
+      "username": "aventador_770_4",
+      "url": "https://x.com/aventador_770_4/status/2133034390955684049",
+      "image_url": "https://pbs.twimg.com/media/HZn6fvdaoAEVp-4.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2133006455230046587",
+      "text": "パンダ。",
+      "display_name": "インド僧@COMITIA【よ20b】",
+      "username": "indozou",
+      "url": "https://x.com/indozou/status/2133006455230046587",
+      "image_url": "https://pbs.twimg.com/media/HZn2EOzbAAAixnI.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132998876911354156",
+      "text": "🏕️のあのシーンの解像度が爆上がりした",
+      "display_name": "sm@12/20東1ア33b",
+      "username": "oct_28_03",
+      "url": "https://x.com/oct_28_03/status/2132998876911354156",
+      "image_url": "https://pbs.twimg.com/media/HZnvEErbYAAuCOB.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132994651275853846",
+      "text": "火曜日の育児漫画です(旅行記)\nもっと小さいとき来てもよかったな",
+      "display_name": "犬犬",
+      "username": "inu_eat_inu",
+      "url": "https://x.com/inu_eat_inu/status/2132994651275853846",
+      "image_url": "https://pbs.twimg.com/media/HZnrVGaaoAEdJ3F.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132966431788814559",
+      "text": "花咲か爺と花吐き犬",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2132966431788814559",
+      "image_url": "https://pbs.twimg.com/media/HZdy1bNasAElJVR.png?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132873621442093445",
+      "text": "少年故の好奇心です",
+      "display_name": "わさび",
+      "username": "legend7749",
+      "url": "https://x.com/legend7749/status/2132873621442093445",
+      "image_url": "https://pbs.twimg.com/media/HZl9LKibYAAvb3z.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
       "post_id": "2132867048011424055",
       "text": "星南",
       "display_name": "ゴゴゴ@c109　1日目東２ナ46b",
@@ -824,6 +892,33 @@
       "first_seen": "2026-12-16T07:03:48.239430+00:00"
     },
     {
+      "post_id": "2132843115807719860",
+      "text": "ねこおじ。番外編\nでかいチキンの日🍗",
+      "display_name": "やじま@ねこおじ7",
+      "username": "yajima_en",
+      "url": "https://x.com/yajima_en/status/2132843115807719860",
+      "image_url": "https://pbs.twimg.com/media/HZlhgWPbMAActUW.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132841296285102432",
+      "text": "「いっぱい描けば上手くなる」への個人的見解",
+      "display_name": "福田ナオ絵C109(木)西1つ15a",
+      "username": "fukku7010gmail1",
+      "url": "https://x.com/fukku7010gmail1/status/2132841296285102432",
+      "image_url": "https://pbs.twimg.com/media/HZlftyzaIAAsMHh.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132807918039024016",
+      "text": "本日の振り返り育児漫画です\n1→2→3→4→5歳時の今ごろです",
+      "display_name": "犬犬",
+      "username": "inu_eat_inu",
+      "url": "https://x.com/inu_eat_inu/status/2132807918039024016",
+      "image_url": "https://pbs.twimg.com/media/HZlBftFaYAEpRfI.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
       "post_id": "2132806193186013351",
       "text": "今年伸びた創作百合TOP5を貼る‼️\n#創作百合",
       "display_name": "あとみ",
@@ -831,6 +926,33 @@
       "url": "https://x.com/BptueZ/status/2132806193186013351",
       "image_url": "https://pbs.twimg.com/media/HZk_f62bgAAxWZb.jpg?name=orig",
       "first_seen": "2026-12-16T07:03:48.239430+00:00"
+    },
+    {
+      "post_id": "2132805452278951979",
+      "text": "ウガーッ",
+      "display_name": "うさちゃん組",
+      "username": "usachangm",
+      "url": "https://x.com/usachangm/status/2132805452278951979",
+      "image_url": "https://pbs.twimg.com/media/HZk_QTqbYAAc-Cv.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132801986064163073",
+      "text": "キッチンに飛び散っていた謎の黒い液体の正体",
+      "display_name": "退屈健",
+      "username": "sentakubasami1",
+      "url": "https://x.com/sentakubasami1/status/2132801986064163073",
+      "image_url": "https://pbs.twimg.com/media/HZk7krBaoAAtJfx.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
+      "post_id": "2132801817230893180",
+      "text": "例えると芋っぽい味だった",
+      "display_name": "chick(ひよきち)",
+      "username": "chick_most",
+      "url": "https://x.com/chick_most/status/2132801817230893180",
+      "image_url": "https://pbs.twimg.com/media/HZk78l2aYAEz37u.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
     },
     {
       "post_id": "2132792794179846511",
@@ -851,6 +973,15 @@
       "first_seen": "2026-12-16T07:03:48.239430+00:00"
     },
     {
+      "post_id": "2132779559645057190",
+      "text": "採用率トップ３を薙ぎ倒すボーマンダ\n#ポケモンチャンピオンズ",
+      "display_name": "真鍋　陽",
+      "username": "manabe822",
+      "url": "https://x.com/manabe822/status/2132779559645057190",
+      "image_url": "https://pbs.twimg.com/media/HZkfAoSagAAzLjm.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
+    },
+    {
       "post_id": "2132775130921410968",
       "text": "主文の読み方でわかる裁判の判決",
       "display_name": "スルメデラロチャ",
@@ -867,6 +998,15 @@
       "url": "https://x.com/Penguinbox1/status/2132775061476319613",
       "image_url": "https://pbs.twimg.com/media/HZkjnT8boAA2rff.jpg?name=orig",
       "first_seen": "2026-12-16T07:03:48.239430+00:00"
+    },
+    {
+      "post_id": "2132770140844662949",
+      "text": "飼い主にビックリしてる犬",
+      "display_name": "ジョンソンともゆき",
+      "username": "tomo_yuki2525",
+      "url": "https://x.com/tomo_yuki2525/status/2132770140844662949",
+      "image_url": "https://pbs.twimg.com/media/HZjpC8la4AABt95.jpg?name=orig",
+      "first_seen": "2026-12-16T19:01:24.232904+00:00"
     },
     {
       "post_id": "2132767017694580839",
@@ -2928,132 +3068,6 @@
       "url": "https://x.com/kane_hisa/status/2130206334268383355",
       "image_url": "https://pbs.twimg.com/media/HZADXFRbUAACsro.jpg?name=orig",
       "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130201453503668242",
-      "text": "ちいこいのに世界で一番気が強い生き物\nネザーランドドワーフ",
-      "display_name": "井口病院",
-      "username": "ichthy0stega",
-      "url": "https://x.com/ichthy0stega/status/2130201453503668242",
-      "image_url": "https://pbs.twimg.com/media/HY_-7nobsAA7kjn.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130188808964690325",
-      "text": "舐められたものですねぇ…",
-      "display_name": "魔木",
-      "username": "inknoshimi",
-      "url": "https://x.com/inknoshimi/status/2130188808964690325",
-      "image_url": "https://pbs.twimg.com/media/HY_zbkCagAAcGY5.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130166384936263929",
-      "text": "別に走るのは好きではないトランセンド再掲",
-      "display_name": "坂崎ふれでぃ",
-      "username": "lunaticmonster",
-      "url": "https://x.com/lunaticmonster/status/2130166384936263929",
-      "image_url": "https://pbs.twimg.com/media/HY_e9SWb0AAS1RY.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130146243590729951",
-      "text": "【👻訳アリ心霊マンション👻】62話更新‼️\nカミキリ様の想い、ついに大家さんへ⁉️\nhttps://kuragebunch.com/episode/12207421984126415238",
-      "display_name": "ネブクロ",
-      "username": "nebukuro41",
-      "url": "https://x.com/nebukuro41/status/2130146243590729951",
-      "image_url": "https://pbs.twimg.com/media/HY_B_7RaAAAbHen.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130138289365753989",
-      "text": "画像付き投稿",
-      "display_name": "遊ハち",
-      "username": "nemone_2",
-      "url": "https://x.com/nemone_2/status/2130138289365753989",
-      "image_url": "https://pbs.twimg.com/media/HY_Fe-Ba0AARe9u.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130135213846217084",
-      "text": "レジェンドレースの後：サトノダイヤモンド（花形・弥栄之翠）\n#ウマ娘",
-      "display_name": "Takiki＠C109 (火) 南２ホール ａ16ab",
-      "username": "Takiki2828",
-      "url": "https://x.com/Takiki2828/status/2130135213846217084",
-      "image_url": "https://pbs.twimg.com/media/HY_CipuaQAADpSG.jpg?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2130131603418673344",
-      "text": "モモミドお誕生日おめでとう！！",
-      "display_name": "コガラシの曾孫",
-      "username": "himago000",
-      "url": "https://x.com/himago000/status/2130131603418673344",
-      "image_url": "https://pbs.twimg.com/media/HY-_ZzIbcAEfwEU.jpg?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2130074878808031459",
-      "text": "いのちのいし",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2130074878808031459",
-      "image_url": "https://pbs.twimg.com/media/HYK-Gs9a8AA3lId.jpg?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2130067331434877183",
-      "text": "健康こそが一番のチート",
-      "display_name": "伊東",
-      "username": "ito_44_3",
-      "url": "https://x.com/ito_44_3/status/2130067331434877183",
-      "image_url": "https://pbs.twimg.com/media/HY5NqrkawAA3hki.png?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2129936692656357430",
-      "text": "くノ一っぽいカフカママ",
-      "display_name": "六作＠１日目東7 Ａ17ab",
-      "username": "6sakuu",
-      "url": "https://x.com/6sakuu/status/2129936692656357430",
-      "image_url": "https://pbs.twimg.com/media/HY8N39CbYAAOm1n.png?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2129936131068399637",
-      "text": "ジェンティル童話シリーズまとめ\nウマ娘開けない間のちょっとした時間つぶしになれれば幸いです！\n#ジェンティルドンナ",
-      "display_name": "恭(きょう)",
-      "username": "kyou_fr39",
-      "url": "https://x.com/kyou_fr39/status/2129936131068399637",
-      "image_url": "https://pbs.twimg.com/media/HY8L99vbsAAS3L7.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2129920363379486973",
-      "text": "月曜日の育児漫画です\nえっ3日も空いた…？",
-      "display_name": "犬犬",
-      "username": "inu_eat_inu",
-      "url": "https://x.com/inu_eat_inu/status/2129920363379486973",
-      "image_url": "https://pbs.twimg.com/media/HY7_R_hbQAAyMUd.jpg?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
-    },
-    {
-      "post_id": "2129914691757736374",
-      "text": "時のオカリナで学ぶ世の中の仕組み",
-      "display_name": "退屈健",
-      "username": "sentakubasami1",
-      "url": "https://x.com/sentakubasami1/status/2129914691757736374",
-      "image_url": "https://pbs.twimg.com/media/HY74TSab0AElIr3.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2129913241426067735",
-      "text": "理科の授業で習うメスガキ",
-      "display_name": "DiZ",
-      "username": "dizsonyasuna",
-      "url": "https://x.com/dizsonyasuna/status/2129913241426067735",
-      "image_url": "https://pbs.twimg.com/media/HY74zfib0AAE7qJ.jpg?name=orig",
-      "first_seen": "2026-12-08T18:52:11.101421+00:00"
     }
   ]
 }

@@ -1,10 +1,20 @@
 {
-  "anchor_id": "2133225181544079751",
+  "anchor_id": "2133374287717531751",
   "last_full_scan_jst": "2026-12-17",
   "seen_ids": [
+    "2133374287717531751",
+    "2133339086547247238",
+    "2133336370928095287",
+    "2133328823689073104",
+    "2133242300230942761",
     "2133225181544079751",
+    "2133219179591602413",
+    "2133215390482489662",
+    "2132755060245635490",
     "2133198407565279494",
+    "2133190154718183569",
     "2132759801457488154",
+    "2133156115282264083",
     "2133155188940722602",
     "2133153817684594806",
     "2133149829824180452",
@@ -834,6 +844,51 @@
   ],
   "posts": [
     {
+      "post_id": "2133374287717531751",
+      "text": "じゃあ擦ればもっと落ちるんじゃないか！？",
+      "display_name": "ネコミミ好き之助 火曜日 南2 a15ab",
+      "username": "tsukudasub",
+      "url": "https://x.com/tsukudasub/status/2133374287717531751",
+      "image_url": "https://pbs.twimg.com/media/HZtEmtObAAAhBZh.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133339086547247238",
+      "text": "木曜日の育児漫画です（旅行記）\nしばらく流行った",
+      "display_name": "犬犬",
+      "username": "inu_eat_inu",
+      "url": "https://x.com/inu_eat_inu/status/2133339086547247238",
+      "image_url": "https://pbs.twimg.com/media/HZskl7jaYAAy4rz.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133336370928095287",
+      "text": "取捨選択",
+      "display_name": "津夏なつな",
+      "username": "tunatu727",
+      "url": "https://x.com/tunatu727/status/2133336370928095287",
+      "image_url": "https://pbs.twimg.com/media/HZgGVjnaEAAqpoV.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133328823689073104",
+      "text": "教え子が可愛くて仕方ない",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2133328823689073104",
+      "image_url": "https://pbs.twimg.com/media/HZYpsxfbcAA3CIf.png?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133242300230942761",
+      "text": "本日の振り返り育児漫画です\n1→2→3→4→5歳時の今ごろ\n食う、寝る、遊ぶ",
+      "display_name": "犬犬",
+      "username": "inu_eat_inu",
+      "url": "https://x.com/inu_eat_inu/status/2133242300230942761",
+      "image_url": "https://pbs.twimg.com/media/HZrMkMAaQAAJh4O.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
       "post_id": "2133225181544079751",
       "text": "莉波",
       "display_name": "ゴゴゴ@c109　1日目東２ナ46b",
@@ -843,6 +898,24 @@
       "first_seen": "2026-12-17T01:29:01.665845+00:00"
     },
     {
+      "post_id": "2133219179591602413",
+      "text": "ファム・スールです\n(♪ Che vuole questa musica stasera)",
+      "display_name": "tenten",
+      "username": "tentenchan2525",
+      "url": "https://x.com/tentenchan2525/status/2133219179591602413",
+      "image_url": "https://pbs.twimg.com/media/HZq2uHJacAANhEM.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133215390482489662",
+      "text": "画像付き投稿",
+      "display_name": "加藤拓弐",
+      "username": "isiyumi",
+      "url": "https://x.com/isiyumi/status/2133215390482489662",
+      "image_url": "https://pbs.twimg.com/media/HZq0FmQa4AAUnGd.png?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
       "post_id": "2133198407565279494",
       "text": "誤解の絵です。",
       "display_name": "堀出井靖水／新作漫画毎日投稿",
@@ -850,6 +923,24 @@
       "url": "https://x.com/horideiyasumi/status/2133198407565279494",
       "image_url": "https://pbs.twimg.com/media/HZqkhaTbcAAgwlH.png?name=orig",
       "first_seen": "2026-12-17T01:29:01.665845+00:00"
+    },
+    {
+      "post_id": "2133190154718183569",
+      "text": "平日の夜にノアに\nおかえりなさいと言われたい……",
+      "display_name": "そんちょう/c109(火)東2ソ23ab",
+      "username": "somsom135",
+      "url": "https://x.com/somsom135/status/2133190154718183569",
+      "image_url": "https://pbs.twimg.com/media/HZmKSyKacAAQT3N.png?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
+    },
+    {
+      "post_id": "2133156115282264083",
+      "text": "勘",
+      "display_name": "うさちゃん組",
+      "username": "usachangm",
+      "url": "https://x.com/usachangm/status/2133156115282264083",
+      "image_url": "https://pbs.twimg.com/media/HZp-LjSaAAAZdn2.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
     },
     {
       "post_id": "2133155188940722602",
@@ -1237,6 +1328,15 @@
       "url": "https://x.com/hakkinnpt001/status/2132757599028400579",
       "image_url": "https://pbs.twimg.com/media/HZkTdYYbsAA_WMl.jpg?name=orig",
       "first_seen": "2026-12-16T07:03:48.239430+00:00"
+    },
+    {
+      "post_id": "2132755060245635490",
+      "text": "画像付き投稿",
+      "display_name": "あきら@クマウサ連載中",
+      "username": "damedame_ol",
+      "url": "https://x.com/damedame_ol/status/2132755060245635490",
+      "image_url": "https://pbs.twimg.com/media/HZkRaxWb0AALZki.jpg?name=orig",
+      "first_seen": "2026-12-17T08:39:31.728532+00:00"
     },
     {
       "post_id": "2132749198613467463",
@@ -2992,96 +3092,6 @@
       "url": "https://x.com/Y_ashi_n/status/2130495172576510434",
       "image_url": "https://pbs.twimg.com/media/HZEJ6V4a0AA-swY.jpg?name=orig",
       "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130465737513025634",
-      "text": "競走馬の食事量まとめ",
-      "display_name": "坂崎ふれでぃ",
-      "username": "lunaticmonster",
-      "url": "https://x.com/lunaticmonster/status/2130465737513025634",
-      "image_url": "https://pbs.twimg.com/media/HZDvO4HbEAAowny.jpg?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130437264895578193",
-      "text": "ワンチャンメガネ",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2130437264895578193",
-      "image_url": "https://pbs.twimg.com/media/HYK-fnObUAA4rIc.jpg?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130429724908216337",
-      "text": "大事なのは心の繋がりだから",
-      "display_name": "伊東",
-      "username": "ito_44_3",
-      "url": "https://x.com/ito_44_3/status/2130429724908216337",
-      "image_url": "https://pbs.twimg.com/media/HY5Nne5bUAAeu7O.png?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130314270919524806",
-      "text": "シミコ",
-      "display_name": "ゴゴゴ@c109　1日目東２ナ46b",
-      "username": "gogogorx",
-      "url": "https://x.com/gogogorx/status/2130314270919524806",
-      "image_url": "https://pbs.twimg.com/media/HZBlhoObkAAWaia.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130313352471810549",
-      "text": "衝撃的な絵です。",
-      "display_name": "堀出井靖水／新作漫画毎日投稿",
-      "username": "horideiyasumi",
-      "url": "https://x.com/horideiyasumi/status/2130313352471810549",
-      "image_url": "https://pbs.twimg.com/media/HZBke2LagAAitvb.png?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130307808768004377",
-      "text": "リンク以外はちゃんと７年生きてきたんだヨ",
-      "display_name": "わさび",
-      "username": "legend7749",
-      "url": "https://x.com/legend7749/status/2130307808768004377",
-      "image_url": "https://pbs.twimg.com/media/HZBfisVaMAEVMvD.jpg?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130286622533210431",
-      "text": "上位存在の京極",
-      "display_name": "DiZ",
-      "username": "dizsonyasuna",
-      "url": "https://x.com/dizsonyasuna/status/2130286622533210431",
-      "image_url": "https://pbs.twimg.com/media/HZBMZF3bQAA5KPs.jpg?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130265415461052889",
-      "text": "猫のミュージシャンたち",
-      "display_name": "pandania",
-      "username": "pandania0",
-      "url": "https://x.com/pandania0/status/2130265415461052889",
-      "image_url": "https://pbs.twimg.com/media/HZA4z05awAAiTkf.jpg?name=orig",
-      "first_seen": "2026-12-09T21:27:14.402348+00:00"
-    },
-    {
-      "post_id": "2130260537279955141",
-      "text": "【再掲】惚れ薬を苦手な女にかけてしまった話\n#創作百合",
-      "display_name": "あとみ",
-      "username": "BptueZ",
-      "url": "https://x.com/BptueZ/status/2130260537279955141",
-      "image_url": "https://pbs.twimg.com/media/HZA0qmQbAAAyvz5.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
-    },
-    {
-      "post_id": "2130258570507936181",
-      "text": "ロスモンティスとドクター👅",
-      "display_name": "ラピス",
-      "username": "na_tarapisu153",
-      "url": "https://x.com/na_tarapisu153/status/2130258570507936181",
-      "image_url": "https://pbs.twimg.com/media/HZAy4MQbIAE0be2.jpg?name=orig",
-      "first_seen": "2026-12-09T04:55:24.619511+00:00"
     }
   ]
 }

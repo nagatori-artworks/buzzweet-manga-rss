@@ -1,6 +1,6 @@
 {
   "anchor_id": "2133769564504899756",
-  "last_full_scan_jst": "2026-12-18",
+  "last_full_scan_jst": "2026-12-19",
   "seen_ids": [
     "2133769564504899756",
     "2133760392509948265",
@@ -18,15 +18,21 @@
     "2133577448382169118",
     "2133554498085986546",
     "2133547548279537668",
+    "2133534772903502124",
+    "2133532354618741027",
+    "2133525530486186206",
     "2133517567956484156",
     "2133515982077677684",
     "2133510515670585809",
+    "2133507316112883861",
+    "2133502492713627771",
     "2133501358737363031",
     "2133499781863686616",
     "2133499746572742837",
     "2133494915359527017",
     "2133490929864704430",
     "2133488630379561030",
+    "2133483841369395529",
     "2133482516216787433",
     "2133470049973526757",
     "2133455010486984948",
@@ -1005,6 +1011,33 @@
       "first_seen": "2026-12-17T22:19:26.072356+00:00"
     },
     {
+      "post_id": "2133534772903502124",
+      "text": "とんかつおばけ",
+      "display_name": "pandania",
+      "username": "pandania0",
+      "url": "https://x.com/pandania0/status/2133534772903502124",
+      "image_url": "https://pbs.twimg.com/media/HZvWiwCa4AAXqxt.jpg?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
+    },
+    {
+      "post_id": "2133532354618741027",
+      "text": "お詫び　再掲",
+      "display_name": "ギンガム@おいでよ魔法少女村（不法占拠）",
+      "username": "Agamalgam",
+      "url": "https://x.com/Agamalgam/status/2133532354618741027",
+      "image_url": "https://pbs.twimg.com/media/HZvUV_6b0AATuxf.png?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
+    },
+    {
+      "post_id": "2133525530486186206",
+      "text": "twst×pkmn のいる世界。",
+      "display_name": "うさちゃん組",
+      "username": "usachangm",
+      "url": "https://x.com/usachangm/status/2133525530486186206",
+      "image_url": "https://pbs.twimg.com/media/HZvOKXGbQAAabWi.jpg?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
+    },
+    {
       "post_id": "2133517567956484156",
       "text": "せめて一思いにカットしてから…",
       "display_name": "伊東",
@@ -1030,6 +1063,24 @@
       "url": "https://x.com/noreal_koma/status/2133510515670585809",
       "image_url": "https://pbs.twimg.com/media/HZu7xZub0AA8_49.jpg?name=orig",
       "first_seen": "2026-12-17T22:19:26.072356+00:00"
+    },
+    {
+      "post_id": "2133507316112883861",
+      "text": "どくどくだまバトル\n#ポケモンチャンピオンズ",
+      "display_name": "真鍋　陽",
+      "username": "manabe822",
+      "url": "https://x.com/manabe822/status/2133507316112883861",
+      "image_url": "https://pbs.twimg.com/media/HZu9YnabMAAzr9v.jpg?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
+    },
+    {
+      "post_id": "2133502492713627771",
+      "text": "姫崎莉波vs賀陽燐羽",
+      "display_name": "エイリアアアンC109 1日目 西2 あ32ab",
+      "username": "AlienAlienP",
+      "url": "https://x.com/AlienAlienP/status/2133502492713627771",
+      "image_url": "https://pbs.twimg.com/media/HZu4wSzbwAAuulN.jpg?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
     },
     {
       "post_id": "2133501358737363031",
@@ -1084,6 +1135,15 @@
       "url": "https://x.com/siroyagishugo/status/2133488630379561030",
       "image_url": "https://pbs.twimg.com/media/HZusmfka0AA5Jtx.jpg?name=orig",
       "first_seen": "2026-12-17T22:19:26.072356+00:00"
+    },
+    {
+      "post_id": "2133483841369395529",
+      "text": "#今年も残りわずかなので今年一番伸びた絵を貼る\nこれかい",
+      "display_name": "工藤 改@C109(水)西2か35ab",
+      "username": "aiueobaio5",
+      "url": "https://x.com/aiueobaio5/status/2133483841369395529",
+      "image_url": "https://pbs.twimg.com/media/HZun8s8boAAG-Q8.jpg?name=orig",
+      "first_seen": "2026-12-18T16:24:21.987459+00:00"
     },
     {
       "post_id": "2133482516216787433",
@@ -3072,60 +3132,6 @@
       "username": "inknoshimi",
       "url": "https://x.com/inknoshimi/status/2130924422039212105",
       "image_url": "https://pbs.twimg.com/media/HZKQduwaMAAkV0j.jpg?name=orig",
-      "first_seen": "2026-12-11T06:00:13.181829+00:00"
-    },
-    {
-      "post_id": "2130870947989373168",
-      "text": "#今年一番伸びた絵を貼る\nこれでした。\n「彼氏の手持ちにいて欲しくないポケモン第一位」",
-      "display_name": "ネコミミ好き之助 火曜日 南2 a15ab",
-      "username": "tsukudasub",
-      "url": "https://x.com/tsukudasub/status/2130870947989373168",
-      "image_url": "https://pbs.twimg.com/media/HZJf1MIa8AEZc55.jpg?name=orig",
-      "first_seen": "2026-12-10T10:33:35.846129+00:00"
-    },
-    {
-      "post_id": "2130867187816833512",
-      "text": "画像付き投稿",
-      "display_name": "遊ハち",
-      "username": "nemone_2",
-      "url": "https://x.com/nemone_2/status/2130867187816833512",
-      "image_url": "https://pbs.twimg.com/media/HZJcabvbUAAzsCF.jpg?name=orig",
-      "first_seen": "2026-12-11T06:00:13.181829+00:00"
-    },
-    {
-      "post_id": "2130860806418157815",
-      "text": "仲良しな先輩後輩",
-      "display_name": "そんちょう/c109(火)東2ソ23ab",
-      "username": "somsom135",
-      "url": "https://x.com/somsom135/status/2130860806418157815",
-      "image_url": "https://pbs.twimg.com/media/HZByNfEaMAA-r5C.jpg?name=orig",
-      "first_seen": "2026-12-11T06:00:13.181829+00:00"
-    },
-    {
-      "post_id": "2130860058036629779",
-      "text": "自動ドア\n#かみさまキツネとサラリーマン",
-      "display_name": "ヤシン",
-      "username": "Y_ashi_n",
-      "url": "https://x.com/Y_ashi_n/status/2130860058036629779",
-      "image_url": "https://pbs.twimg.com/media/HZI_TmcaQAApfYu.jpg?name=orig",
-      "first_seen": "2026-12-10T10:33:35.846129+00:00"
-    },
-    {
-      "post_id": "2130858544027312378",
-      "text": "『見守り隊管狐③』\n#管狐のモナカ",
-      "display_name": "夜風さららモナカ2巻",
-      "username": "koikoisararira",
-      "url": "https://x.com/koikoisararira/status/2130858544027312378",
-      "image_url": "https://pbs.twimg.com/media/HZJTtQ7aUAA9uCU.jpg?name=orig",
-      "first_seen": "2026-12-11T06:00:13.181829+00:00"
-    },
-    {
-      "post_id": "2130857779812598227",
-      "text": "ヒシミラクルのプール調教のお話\n「ああ、トレーナー諸君。ちょっと混乱しちゃったかな？まぁ今の説明の通り、ヒシミラクルの勝利にプールは必要ってことさ。じゃあトレーニング頑張って。」",
-      "display_name": "坂崎ふれでぃ",
-      "username": "lunaticmonster",
-      "url": "https://x.com/lunaticmonster/status/2130857779812598227",
-      "image_url": "https://pbs.twimg.com/media/HZJTY5YaQAAopge.jpg?name=orig",
       "first_seen": "2026-12-11T06:00:13.181829+00:00"
     }
   ]

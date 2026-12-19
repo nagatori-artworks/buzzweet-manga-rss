@@ -1,13 +1,22 @@
 {
-  "anchor_id": "2133939634531168757",
+  "anchor_id": "2134121549271798115",
   "last_full_scan_jst": "2026-12-19",
   "seen_ids": [
+    "2134121549271798115",
+    "2134111097863262673",
+    "2134061145577173243",
+    "2134004220361916906",
+    "2134000369395253485",
+    "2133967789262340578",
     "2133939634531168757",
     "2133898053031784492",
+    "2133897886756937873",
     "2133895589389852705",
     "2133892924995928488",
     "2133890238317785473",
     "2133884911887265897",
+    "2133883488403394853",
+    "2133879950461546820",
     "2133874566397342051",
     "2133872903510978726",
     "2133834684442554753",
@@ -911,6 +920,60 @@
   ],
   "posts": [
     {
+      "post_id": "2134121549271798115",
+      "text": "初見の反応\n#かみさまキツネとサラリーマン",
+      "display_name": "ヤシン",
+      "username": "Y_ashi_n",
+      "url": "https://x.com/Y_ashi_n/status/2134121549271798115",
+      "image_url": "https://pbs.twimg.com/media/HZzVtDcakAAy4uT.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2134111097863262673",
+      "text": "チアラモーヌ\n#ウマ娘",
+      "display_name": "Takiki＠C109 (火) 南２ホール ａ16ab",
+      "username": "Takiki2828",
+      "url": "https://x.com/Takiki2828/status/2134111097863262673",
+      "image_url": "https://pbs.twimg.com/media/HZ3ipgRbsAEaW7l.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2134061145577173243",
+      "text": "真っ黒！(詠唱破棄)",
+      "display_name": "allitell＠C109(火)南2 a09b",
+      "username": "allitell",
+      "url": "https://x.com/allitell/status/2134061145577173243",
+      "image_url": "https://pbs.twimg.com/media/HZ2Tu-3asAAYPlM.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2134004220361916906",
+      "text": "白銀の城のネタバレを踏みたくない人は読まないでください",
+      "display_name": "ゴゴゴ@c109　1日目東２ナ46b",
+      "username": "gogogorx",
+      "url": "https://x.com/gogogorx/status/2134004220361916906",
+      "image_url": "https://pbs.twimg.com/media/HZ2BRdKaUAA0Wwo.png?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2134000369395253485",
+      "text": "本日の振り返り育児漫画です\n1→2→3→4→5歳時の今ごろ\nコメント思いつかないぜ",
+      "display_name": "犬犬",
+      "username": "inu_eat_inu",
+      "url": "https://x.com/inu_eat_inu/status/2134000369395253485",
+      "image_url": "https://pbs.twimg.com/media/HZ1-BjIaAAEle5w.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2133967789262340578",
+      "text": "指摘されて初めて恥ずかしいと思うリンク君",
+      "display_name": "わさび",
+      "username": "legend7749",
+      "url": "https://x.com/legend7749/status/2133967789262340578",
+      "image_url": "https://pbs.twimg.com/media/HZ1gGUHa4AA0Pkd.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
       "post_id": "2133939634531168757",
       "text": "大人の本気の絵です。",
       "display_name": "堀出井靖水／新作漫画毎日投稿",
@@ -927,6 +990,15 @@
       "url": "https://x.com/chick_most/status/2133898053031784492",
       "image_url": "https://pbs.twimg.com/media/HZ0g92AaQAAx-vB.jpg?name=orig",
       "first_seen": "2026-12-18T22:14:21.627222+00:00"
+    },
+    {
+      "post_id": "2133897886756937873",
+      "text": "酔ったフリをして誘うお姉さん\n一枚⤴️しました☺️",
+      "display_name": "マメ",
+      "username": "mame1645",
+      "url": "https://x.com/mame1645/status/2133897886756937873",
+      "image_url": "https://pbs.twimg.com/media/HZ0eHNjb0AAMIUT.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
     },
     {
       "post_id": "2133895589389852705",
@@ -963,6 +1035,24 @@
       "url": "https://x.com/adamant369/status/2133884911887265897",
       "image_url": "https://pbs.twimg.com/media/HZ0U7OHasAAlseg.jpg?name=orig",
       "first_seen": "2026-12-18T22:14:21.627222+00:00"
+    },
+    {
+      "post_id": "2133883488403394853",
+      "text": "私の楽曲を睡眠導入にしているんですね笑\n『VEIL』を！？",
+      "display_name": "エイリアアアンC109 1日目 西2 あ32ab",
+      "username": "AlienAlienP",
+      "url": "https://x.com/AlienAlienP/status/2133883488403394853",
+      "image_url": "https://pbs.twimg.com/media/HZ0SfWla0AAF3iu.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
+    },
+    {
+      "post_id": "2133879950461546820",
+      "text": "江戸時代かよ",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2133879950461546820",
+      "image_url": "https://pbs.twimg.com/media/HYGD-M1bQAALA7U.jpg?name=orig",
+      "first_seen": "2026-12-19T08:12:34.102145+00:00"
     },
     {
       "post_id": "2133874566397342051",
@@ -3077,87 +3167,6 @@
       "username": "lunaticmonster",
       "url": "https://x.com/lunaticmonster/status/2131245956163326264",
       "image_url": "https://pbs.twimg.com/media/HZO0wCIa4AA8bYj.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131238894004023320",
-      "text": "今年１番はVIVANTの阿部さんがウッディになるとこでした！！\n#今年も残りわずかなので今年一番伸びた絵を貼る",
-      "display_name": "真鍋　陽",
-      "username": "manabe822",
-      "url": "https://x.com/manabe822/status/2131238894004023320",
-      "image_url": "https://pbs.twimg.com/media/HZOuBglbIAA4Ois.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131225538853470554",
-      "text": "❤️🐉",
-      "display_name": "ペンギンボックス@映画2弾長編コミック発売",
-      "username": "Penguinbox1",
-      "url": "https://x.com/Penguinbox1/status/2131225538853470554",
-      "image_url": "https://pbs.twimg.com/media/HZOiUZxaEAAOIoj.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131222466362064961",
-      "text": "えいっ\nhttps://amzn.asia/d/05nKrLtZ\n#会社と私生活\nhttps://www.amazon.co.jp/dp/B0HLBNYVXV?_encoding=UTF8&psc=1&ref=cm_sw_r_ffobk_cp_ud_dp_98M7JX3V8891831KXCAQ&ref_=cm_sw_r_ffobk_cp_ud_dp_98M7JX3V8891831KXCAQ&social_share=cm_sw_r_ffobk_cp_ud_dp_98M7JX3V8891831KXCAQ&bestFormat=true",
-      "display_name": "金沢真之介",
-      "username": "koikanazawa",
-      "url": "https://x.com/koikanazawa/status/2131222466362064961",
-      "image_url": "https://pbs.twimg.com/media/HZLykSDacAAtaSv.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131222451178594395",
-      "text": "画像付き投稿",
-      "display_name": "𝐴𝑣𝑒𝑛𝑡𝑎𝑑𝑜𝑟",
-      "username": "aventador_770_4",
-      "url": "https://x.com/aventador_770_4/status/2131222451178594395",
-      "image_url": "https://pbs.twimg.com/media/HZOSf1fa0AA14fp.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131222442345681224",
-      "text": "腹筋崩壊",
-      "display_name": "キュルZ",
-      "username": "kyuryuZ",
-      "url": "https://x.com/kyuryuZ/status/2131222442345681224",
-      "image_url": "https://pbs.twimg.com/media/HZOd2AXaoAARYd1.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131207590965027010",
-      "text": "50年後のゲーム機\n#50年後の老人ホーム",
-      "display_name": "金沢真之介",
-      "username": "koikanazawa",
-      "url": "https://x.com/koikanazawa/status/2131207590965027010",
-      "image_url": "https://pbs.twimg.com/media/HZNwwGBbMAAFJqe.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131166711147819434",
-      "text": "金曜日の育児漫画です\n子供の世界シンプルすぎ",
-      "display_name": "犬犬",
-      "username": "inu_eat_inu",
-      "url": "https://x.com/inu_eat_inu/status/2131166711147819434",
-      "image_url": "https://pbs.twimg.com/media/HZNs082asAEcoKU.jpg?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131154492569665664",
-      "text": "百合かよォォォォ！！！",
-      "display_name": "伊東",
-      "username": "ito_44_3",
-      "url": "https://x.com/ito_44_3/status/2131154492569665664",
-      "image_url": "https://pbs.twimg.com/media/HZI6UefaQAAM1ed.png?name=orig",
-      "first_seen": "2026-12-11T23:46:52.806281+00:00"
-    },
-    {
-      "post_id": "2131143292821856292",
-      "text": "Мила героїня та крутий герой",
-      "display_name": "岩飛猫",
-      "username": "iwawotobuneko",
-      "url": "https://x.com/iwawotobuneko/status/2131143292821856292",
-      "image_url": "https://pbs.twimg.com/media/HZNVpgVa4AAX30D.jpg?name=orig",
       "first_seen": "2026-12-11T23:46:52.806281+00:00"
     }
   ]

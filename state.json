@@ -1,6 +1,6 @@
 {
   "anchor_id": "2134492118865633391",
-  "last_full_scan_jst": "2026-12-20",
+  "last_full_scan_jst": "2026-12-21",
   "seen_ids": [
     "2134492118865633391",
     "2134489653839593540",
@@ -19,12 +19,16 @@
     "2134246410715549884",
     "2134245544671486282",
     "2134242480787017738",
+    "2134242356782403784",
     "2133834684442554753",
     "2134239782222131378",
+    "2134239672939544622",
     "2134235291267555418",
+    "2134234725242057172",
     "2134234142707691824",
     "2134227487077142543",
     "2134227249410756713",
+    "2134226030269534366",
     "2134218077072187667",
     "2134214638497878120",
     "2134214222326444514",
@@ -1107,6 +1111,15 @@
       "first_seen": "2026-12-19T19:54:28.532906+00:00"
     },
     {
+      "post_id": "2134242356782403784",
+      "text": "和犬たるものこれくらいはね",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2134242356782403784",
+      "image_url": "https://pbs.twimg.com/media/HYGEBPFaEAA20YY.jpg?name=orig",
+      "first_seen": "2026-12-20T18:40:38.538028+00:00"
+    },
+    {
       "post_id": "2134239782222131378",
       "text": "エイヤとドクター",
       "display_name": "ラピス",
@@ -1116,6 +1129,15 @@
       "first_seen": "2026-12-19T19:54:28.532906+00:00"
     },
     {
+      "post_id": "2134239672939544622",
+      "text": "笑ってしまった",
+      "display_name": "コガラシの曾孫",
+      "username": "himago000",
+      "url": "https://x.com/himago000/status/2134239672939544622",
+      "image_url": "https://pbs.twimg.com/media/HZ5Xq71aIAAAVr3.jpg?name=orig",
+      "first_seen": "2026-12-20T18:40:38.538028+00:00"
+    },
+    {
       "post_id": "2134235291267555418",
       "text": "画像付き投稿",
       "display_name": "存在しない漫画の1コマbot",
@@ -1123,6 +1145,15 @@
       "url": "https://x.com/noreal_koma/status/2134235291267555418",
       "image_url": "https://pbs.twimg.com/media/HZ5OubYbwAAMNl9.jpg?name=orig",
       "first_seen": "2026-12-19T19:54:28.532906+00:00"
+    },
+    {
+      "post_id": "2134234725242057172",
+      "text": "ついにマミ実装きたぁあああああああああ！！！！\n誰？！",
+      "display_name": "比宮じょーずC109 1日目 東1ア19ab",
+      "username": "ramune_himiya",
+      "url": "https://x.com/ramune_himiya/status/2134234725242057172",
+      "image_url": "https://pbs.twimg.com/media/HZ5TEtvbsAAaxi8.jpg?name=orig",
+      "first_seen": "2026-12-20T18:40:38.538028+00:00"
     },
     {
       "post_id": "2134234142707691824",
@@ -1150,6 +1181,15 @@
       "url": "https://x.com/sino_sakisaki/status/2134227249410756713",
       "image_url": "https://pbs.twimg.com/media/HZ5KDPEaIAAG_r4.jpg?name=orig",
       "first_seen": "2026-12-19T19:54:28.532906+00:00"
+    },
+    {
+      "post_id": "2134226030269534366",
+      "text": "米中露首脳会談のまとめ",
+      "display_name": "スルメデラロチャ",
+      "username": "surumelock",
+      "url": "https://x.com/surumelock/status/2134226030269534366",
+      "image_url": "https://pbs.twimg.com/media/HZ5LJDJboAAgnKz.jpg?name=orig",
+      "first_seen": "2026-12-20T18:40:38.538028+00:00"
     },
     {
       "post_id": "2134218077072187667",
@@ -3165,42 +3205,6 @@
       "username": "AlienAlienP",
       "url": "https://x.com/AlienAlienP/status/2131690530991899113",
       "image_url": "https://pbs.twimg.com/media/HZR9jThaMAA0iH5.jpg?name=orig",
-      "first_seen": "2026-12-13T06:32:01.529429+00:00"
-    },
-    {
-      "post_id": "2131678609849098432",
-      "text": "「クリスマスの忘れられない出来事」その50",
-      "display_name": "しろやぎ秋吾",
-      "username": "siroyagishugo",
-      "url": "https://x.com/siroyagishugo/status/2131678609849098432",
-      "image_url": "https://pbs.twimg.com/media/HZU-ZaGboAEfPLa.jpg?name=orig",
-      "first_seen": "2026-12-13T06:32:01.529429+00:00"
-    },
-    {
-      "post_id": "2131675445133553954",
-      "text": "塩対応と罰ゲーム「ジャージ交換」\n1/2",
-      "display_name": "ホリリオト",
-      "username": "rierioto",
-      "url": "https://x.com/rierioto/status/2131675445133553954",
-      "image_url": "https://pbs.twimg.com/media/HZU7hMDaoAANkxA.jpg?name=orig",
-      "first_seen": "2026-12-13T06:32:01.529429+00:00"
-    },
-    {
-      "post_id": "2131675143756038455",
-      "text": "親父の最期",
-      "display_name": "津夏なつな",
-      "username": "tunatu727",
-      "url": "https://x.com/tunatu727/status/2131675143756038455",
-      "image_url": "https://pbs.twimg.com/media/HZU7J1ebUAAgyvu.jpg?name=orig",
-      "first_seen": "2026-12-13T06:32:01.529429+00:00"
-    },
-    {
-      "post_id": "2131666254553604242",
-      "text": "画像付き投稿",
-      "display_name": "鍋色きん@C109火曜日 東7-Ｄ38a",
-      "username": "golden_nabe",
-      "url": "https://x.com/golden_nabe/status/2131666254553604242",
-      "image_url": "https://pbs.twimg.com/media/HZUzKIqaYAAJytt.jpg?name=orig",
       "first_seen": "2026-12-13T06:32:01.529429+00:00"
     }
   ]

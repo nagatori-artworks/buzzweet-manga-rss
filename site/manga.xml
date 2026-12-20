@@ -5,7 +5,7 @@
     <link>https://buzzweet.com/manga-tweet/</link>
     <description>Buzzweetの話題の漫画ツイートをまとめる非公式の個人用RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:42:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:40:38 +0000</lastBuildDate>
     <generator>BuzzweetMangaRSS</generator>
     <item>
       <title>嫁ノゾミでした
@@ -203,6 +203,17 @@
       <content:encoded>&lt;p&gt;比宮じょーずC109 1日目 東1ア19ab｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5aFd0a0AAJDUt.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>和犬たるものこれくらいはね</title>
+      <link>https://x.com/ito_44_3/status/2134242356782403784</link>
+      <guid isPermaLink="false">buzzweet-x-2134242356782403784</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:04 +0000</pubDate>
+      <description>伊東｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>伊東</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HYGEBPFaEAA20YY.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HYGEBPFaEAA20YY.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;伊東｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HYGEBPFaEAA20YY.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>エイヤとドクター</title>
       <link>https://x.com/na_tarapisu153/status/2134239782222131378</link>
       <guid isPermaLink="false">buzzweet-x-2134239782222131378</guid>
@@ -214,6 +225,17 @@
       <content:encoded>&lt;p&gt;ラピス｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5XxOxaIAARuvF.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>笑ってしまった</title>
+      <link>https://x.com/himago000/status/2134239672939544622</link>
+      <guid isPermaLink="false">buzzweet-x-2134239672939544622</guid>
+      <pubDate>Sat, 19 Dec 2026 10:49:24 +0000</pubDate>
+      <description>コガラシの曾孫｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>コガラシの曾孫</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HZ5Xq71aIAAAVr3.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HZ5Xq71aIAAAVr3.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;コガラシの曾孫｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5Xq71aIAAAVr3.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>画像付き投稿</title>
       <link>https://x.com/noreal_koma/status/2134235291267555418</link>
       <guid isPermaLink="false">buzzweet-x-2134235291267555418</guid>
@@ -223,6 +245,18 @@
       <media:thumbnail url="https://pbs.twimg.com/media/HZ5OubYbwAAMNl9.jpg?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HZ5OubYbwAAMNl9.jpg?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;存在しない漫画の1コマbot｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5OubYbwAAMNl9.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ついにマミ実装きたぁあああああああああ！！！！
+誰？！</title>
+      <link>https://x.com/ramune_himiya/status/2134234725242057172</link>
+      <guid isPermaLink="false">buzzweet-x-2134234725242057172</guid>
+      <pubDate>Sat, 19 Dec 2026 10:29:45 +0000</pubDate>
+      <description>比宮じょーずC109 1日目 東1ア19ab｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>比宮じょーずC109 1日目 東1ア19ab</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HZ5TEtvbsAAaxi8.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HZ5TEtvbsAAaxi8.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;比宮じょーずC109 1日目 東1ア19ab｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5TEtvbsAAaxi8.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>肌荒れ酷いのしんどすぎる</title>
@@ -257,6 +291,17 @@
       <media:thumbnail url="https://pbs.twimg.com/media/HZ5KDPEaIAAG_r4.jpg?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HZ5KDPEaIAAG_r4.jpg?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;しの｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5KDPEaIAAG_r4.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>米中露首脳会談のまとめ</title>
+      <link>https://x.com/surumelock/status/2134226030269534366</link>
+      <guid isPermaLink="false">buzzweet-x-2134226030269534366</guid>
+      <pubDate>Sat, 19 Dec 2026 09:55:12 +0000</pubDate>
+      <description>スルメデラロチャ｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>スルメデラロチャ</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HZ5LJDJboAAgnKz.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HZ5LJDJboAAgnKz.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;スルメデラロチャ｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ5LJDJboAAgnKz.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>頼りにされてたスぺちゃんのお話再掲</title>
@@ -2792,51 +2837,6 @@ https://www.amazon.co.jp/dp/4040767527?ref=cm_sw_r_ffobk_cp_ud_dp_GQVQ2Q882GQS5M
       <media:thumbnail url="https://pbs.twimg.com/media/HZR9jThaMAA0iH5.jpg?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HZR9jThaMAA0iH5.jpg?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;エイリアアアンCOMITIA158東2-も11b｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZR9jThaMAA0iH5.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>「クリスマスの忘れられない出来事」その50</title>
-      <link>https://x.com/siroyagishugo/status/2131678609849098432</link>
-      <guid isPermaLink="false">buzzweet-x-2131678609849098432</guid>
-      <pubDate>Sat, 12 Dec 2026 09:12:39 +0000</pubDate>
-      <description>しろやぎ秋吾｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>しろやぎ秋吾</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZU-ZaGboAEfPLa.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZU-ZaGboAEfPLa.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;しろやぎ秋吾｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZU-ZaGboAEfPLa.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>塩対応と罰ゲーム「ジャージ交換」
-1/2</title>
-      <link>https://x.com/rierioto/status/2131675445133553954</link>
-      <guid isPermaLink="false">buzzweet-x-2131675445133553954</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:05 +0000</pubDate>
-      <description>ホリリオト｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>ホリリオト</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZU7hMDaoAANkxA.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZU7hMDaoAANkxA.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;ホリリオト｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZU7hMDaoAANkxA.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>親父の最期</title>
-      <link>https://x.com/tunatu727/status/2131675143756038455</link>
-      <guid isPermaLink="false">buzzweet-x-2131675143756038455</guid>
-      <pubDate>Sat, 12 Dec 2026 08:58:53 +0000</pubDate>
-      <description>津夏なつな｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>津夏なつな</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZU7J1ebUAAgyvu.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZU7J1ebUAAgyvu.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;津夏なつな｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZU7J1ebUAAgyvu.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>画像付き投稿</title>
-      <link>https://x.com/golden_nabe/status/2131666254553604242</link>
-      <guid isPermaLink="false">buzzweet-x-2131666254553604242</guid>
-      <pubDate>Sat, 12 Dec 2026 08:23:34 +0000</pubDate>
-      <description>鍋色きん@C109火曜日 東7-Ｄ38a｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>鍋色きん@C109火曜日 東7-Ｄ38a</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZUzKIqaYAAJytt.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZUzKIqaYAAJytt.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;鍋色きん@C109火曜日 東7-Ｄ38a｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZUzKIqaYAAJytt.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

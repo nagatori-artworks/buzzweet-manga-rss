@@ -1,6 +1,6 @@
 {
   "anchor_id": "2135943217837441138",
-  "last_full_scan_jst": "2026-12-24",
+  "last_full_scan_jst": "2026-12-25",
   "seen_ids": [
     "2135943217837441138",
     "2135936247810199581",
@@ -26,8 +26,11 @@
     "2135661694592696344",
     "2135658738896023560",
     "2135648931862511863",
+    "2135648187222577268",
     "2135329537122791469",
     "2135621518570987797",
+    "2135608607278542987",
+    "2135608092821705103",
     "2135597445820403900",
     "2135577435240534392",
     "2135575487217012952",
@@ -1299,6 +1302,15 @@
       "first_seen": "2026-12-24T00:32:32.042197+00:00"
     },
     {
+      "post_id": "2135648187222577268",
+      "text": "子供の頃クリスマスであったこと",
+      "display_name": "はるみなまう",
+      "username": "uryuuminene18",
+      "url": "https://x.com/uryuuminene18/status/2135648187222577268",
+      "image_url": "https://pbs.twimg.com/media/HaNYlY6bUAATso0.jpg?name=orig",
+      "first_seen": "2026-12-24T17:22:38.788127+00:00"
+    },
+    {
       "post_id": "2135621518570987797",
       "text": "クリスマスとオグリキャップとオグリキャップのファンのお話再掲",
       "display_name": "坂崎ふれでぃ",
@@ -1306,6 +1318,24 @@
       "url": "https://x.com/lunaticmonster/status/2135621518570987797",
       "image_url": "https://pbs.twimg.com/media/HaNAX76bAAAiCvU.jpg?name=orig",
       "first_seen": "2026-12-24T00:32:32.042197+00:00"
+    },
+    {
+      "post_id": "2135608607278542987",
+      "text": "←ヤンキー　その右腕→",
+      "display_name": "おーにじょうろく",
+      "username": "923disk",
+      "url": "https://x.com/923disk/status/2135608607278542987",
+      "image_url": "https://pbs.twimg.com/media/HaM0tAKboAAocmo.jpg?name=orig",
+      "first_seen": "2026-12-24T17:22:38.788127+00:00"
+    },
+    {
+      "post_id": "2135608092821705103",
+      "text": "#ウマ娘",
+      "display_name": "森キノコ★【冬コミ現地委託】詳細はのちほど",
+      "username": "morikinoko8888",
+      "url": "https://x.com/morikinoko8888/status/2135608092821705103",
+      "image_url": "https://pbs.twimg.com/media/HaM0PkQWQAAGa7u.jpg?name=orig",
+      "first_seen": "2026-12-24T17:22:38.788127+00:00"
     },
     {
       "post_id": "2135597445820403900",
@@ -3313,33 +3343,6 @@
       "url": "https://x.com/isiyumi/status/2133215390482489662",
       "image_url": "https://pbs.twimg.com/media/HZq0FmQa4AAUnGd.png?name=orig",
       "first_seen": "2026-12-17T08:39:31.728532+00:00"
-    },
-    {
-      "post_id": "2133198407565279494",
-      "text": "誤解の絵です。",
-      "display_name": "堀出井靖水／新作漫画毎日投稿",
-      "username": "horideiyasumi",
-      "url": "https://x.com/horideiyasumi/status/2133198407565279494",
-      "image_url": "https://pbs.twimg.com/media/HZqkhaTbcAAgwlH.png?name=orig",
-      "first_seen": "2026-12-17T01:29:01.665845+00:00"
-    },
-    {
-      "post_id": "2133190154718183569",
-      "text": "平日の夜にノアに\nおかえりなさいと言われたい……",
-      "display_name": "そんちょう/c109(火)東2ソ23ab",
-      "username": "somsom135",
-      "url": "https://x.com/somsom135/status/2133190154718183569",
-      "image_url": "https://pbs.twimg.com/media/HZmKSyKacAAQT3N.png?name=orig",
-      "first_seen": "2026-12-17T08:39:31.728532+00:00"
-    },
-    {
-      "post_id": "2133167755058876677",
-      "text": "猫の嫁いり",
-      "display_name": "pandania",
-      "username": "pandania0",
-      "url": "https://x.com/pandania0/status/2133167755058876677",
-      "image_url": "https://pbs.twimg.com/media/HZqIkfCaYAAX_G9.jpg?name=orig",
-      "first_seen": "2026-12-17T22:19:26.072356+00:00"
     }
   ]
 }

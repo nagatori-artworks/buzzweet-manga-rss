@@ -1,8 +1,30 @@
 {
-  "anchor_id": "2136667355417923910",
+  "anchor_id": "2136837329432215616",
   "last_full_scan_jst": "2026-12-27",
   "seen_ids": [
+    "2136837329432215616",
+    "2136806969830936639",
+    "2136800481855103111",
+    "2135734570964468059",
+    "2136797659751141411",
+    "2136782428480184815",
+    "2136779054116429902",
+    "2136771279818731628",
+    "2136768423862694399",
+    "2136767678220255625",
+    "2136756002259349964",
+    "2136755728933085322",
+    "2136753848526270839",
+    "2136749963543773356",
+    "2136749199039570294",
+    "2136380323122577568",
+    "2136727462788870425",
     "2136667355417923910",
+    "2136659685759709504",
+    "2136653475119313112",
+    "2136640567543202040",
+    "2136620383663182126",
+    "2136594210736513120",
     "2136590312634028345",
     "2136526077925511228",
     "2136475427615224224",
@@ -1173,6 +1195,141 @@
   ],
   "posts": [
     {
+      "post_id": "2136837329432215616",
+      "text": "手頃な絵です。",
+      "display_name": "堀出井靖水／新作漫画毎日投稿",
+      "username": "horideiyasumi",
+      "url": "https://x.com/horideiyasumi/status/2136837329432215616",
+      "image_url": "https://pbs.twimg.com/media/HaeSJPkboAAqO00.png?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136806969830936639",
+      "text": "メスガキ軍曹",
+      "display_name": "tenten",
+      "username": "tentenchan2525",
+      "url": "https://x.com/tentenchan2525/status/2136806969830936639",
+      "image_url": "https://pbs.twimg.com/media/Had2jBUa4AAoaBV.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136800481855103111",
+      "text": "漫画まとめ🐈🐈‍🐈",
+      "display_name": "キュルZ",
+      "username": "kyuryuZ",
+      "url": "https://x.com/kyuryuZ/status/2136800481855103111",
+      "image_url": "https://pbs.twimg.com/media/HadwcvfbMAE9Kps.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136797659751141411",
+      "text": "🚽",
+      "display_name": "ちいかわアニメ火金",
+      "username": "ngnchiikawa",
+      "url": "https://x.com/ngnchiikawa/status/2136797659751141411",
+      "image_url": "https://pbs.twimg.com/media/HaduJNNbgAADQ2M.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136782428480184815",
+      "text": "トレーナーがヒモのピカチュウ",
+      "display_name": "DiZ",
+      "username": "dizsonyasuna",
+      "url": "https://x.com/dizsonyasuna/status/2136782428480184815",
+      "image_url": "https://pbs.twimg.com/media/HadgSyIbgAADHbQ.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136779054116429902",
+      "text": "自衛",
+      "display_name": "伊東",
+      "username": "ito_44_3",
+      "url": "https://x.com/ito_44_3/status/2136779054116429902",
+      "image_url": "https://pbs.twimg.com/media/HYGEUQMaoAAn7vX.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136771279818731628",
+      "text": "ハッピーバースデー！！アズサ！！",
+      "display_name": "コガラシの曾孫",
+      "username": "himago000",
+      "url": "https://x.com/himago000/status/2136771279818731628",
+      "image_url": "https://pbs.twimg.com/media/HadWJzyakAAIcoG.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136768423862694399",
+      "text": "気功法\n#シャニマス",
+      "display_name": "きょうさる@一日目西あ73ab",
+      "username": "kyouen2",
+      "url": "https://x.com/kyouen2/status/2136768423862694399",
+      "image_url": "https://pbs.twimg.com/media/HadTBxXbQAAz5xG.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136767678220255625",
+      "text": "1日1回入水してた。",
+      "display_name": "赤血球",
+      "username": "niihao_",
+      "url": "https://x.com/niihao_/status/2136767678220255625",
+      "image_url": "https://pbs.twimg.com/media/HadS4Kyb0AA5l7r.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136756002259349964",
+      "text": "にせさんじ　Season2\n『Doppel-2434』⑩",
+      "display_name": "わをん：同人誌販売中",
+      "username": "wawon_wwn",
+      "url": "https://x.com/wawon_wwn/status/2136756002259349964",
+      "image_url": "https://pbs.twimg.com/media/HadICggaYAANeKb.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136755728933085322",
+      "text": "天国での暮らしはどうですか「枝を売る犬」",
+      "display_name": "中山さん@イラストレーター×看護師",
+      "username": "musashi_0303",
+      "url": "https://x.com/musashi_0303/status/2136755728933085322",
+      "image_url": "https://pbs.twimg.com/media/HadH-DdaYAAwB-M.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136753848526270839",
+      "text": "友達未満だったけど、心の片隅に思い出のある子\n#漫画が読めるハッシュタグ",
+      "display_name": "もしゃもぅ電子書籍発売中",
+      "username": "mosyamou",
+      "url": "https://x.com/mosyamou/status/2136753848526270839",
+      "image_url": "https://pbs.twimg.com/media/HadGSLmbEAAkdF_.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136749963543773356",
+      "text": "「となりの霊感お姉さん」その5",
+      "display_name": "しろやぎ秋吾",
+      "username": "siroyagishugo",
+      "url": "https://x.com/siroyagishugo/status/2136749963543773356",
+      "image_url": "https://pbs.twimg.com/media/HadCxD8bMAAP0Rb.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136749199039570294",
+      "text": "ファムには真の姿がある説……？",
+      "display_name": "ミカヅキモ",
+      "username": "mikazukimo_4780",
+      "url": "https://x.com/mikazukimo_4780/status/2136749199039570294",
+      "image_url": "https://pbs.twimg.com/media/HadCEkLbwAAXzpe.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136727462788870425",
+      "text": "一般歩行巨乳さんと不審者 (1/2)",
+      "display_name": "花咲方茶",
+      "username": "adamant369",
+      "url": "https://x.com/adamant369/status/2136727462788870425",
+      "image_url": "https://pbs.twimg.com/media/HaXnvh-a8AAm-HJ.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
       "post_id": "2136667355417923910",
       "text": "かみさまキツネと雪遊び\n#かみさまキツネとサラリーマン",
       "display_name": "ヤシン",
@@ -1180,6 +1337,51 @@
       "url": "https://x.com/Y_ashi_n/status/2136667355417923910",
       "image_url": "https://pbs.twimg.com/media/Hab3dUwbcAAxD9Q.jpg?name=orig",
       "first_seen": "2026-12-26T11:09:51.222914+00:00"
+    },
+    {
+      "post_id": "2136659685759709504",
+      "text": "ふーんまた水零したんだ",
+      "display_name": "はるみなまう",
+      "username": "uryuuminene18",
+      "url": "https://x.com/uryuuminene18/status/2136659685759709504",
+      "image_url": "https://pbs.twimg.com/media/HabwnU8awAAFfvv.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136653475119313112",
+      "text": "銀狼と罰ゲーム(1/4)",
+      "display_name": "六作＠１日目東7 Ａ17ab",
+      "username": "6sakuu",
+      "url": "https://x.com/6sakuu/status/2136653475119313112",
+      "image_url": "https://pbs.twimg.com/media/HabgYW3agAA9M44.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136640567543202040",
+      "text": "シスター、見せられる。",
+      "display_name": "インド僧@2日目B11ab/ 3日目な15ab",
+      "username": "indozou",
+      "url": "https://x.com/indozou/status/2136640567543202040",
+      "image_url": "https://pbs.twimg.com/media/HabfRWnboAA9rr0.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136620383663182126",
+      "text": "デカい風呂！デカい湯舟！デカいバスルーム！",
+      "display_name": "allitell＠C109(火)南2 a09b",
+      "username": "allitell",
+      "url": "https://x.com/allitell/status/2136620383663182126",
+      "image_url": "https://pbs.twimg.com/media/HabMzSpaEAAolIo.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136594210736513120",
+      "text": "ああああああああああ",
+      "display_name": "比宮じょーずC109 1日目 東1ア19ab",
+      "username": "ramune_himiya",
+      "url": "https://x.com/ramune_himiya/status/2136594210736513120",
+      "image_url": "https://pbs.twimg.com/media/Haa07MlacAAKteS.png?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
     },
     {
       "post_id": "2136590312634028345",
@@ -1396,6 +1598,15 @@
       "url": "https://x.com/hakkinnpt001/status/2136381480448442501",
       "image_url": "https://pbs.twimg.com/media/HaXzV3UbwAAweJJ.jpg?name=orig",
       "first_seen": "2026-12-25T21:24:15.363398+00:00"
+    },
+    {
+      "post_id": "2136380323122577568",
+      "text": "画像付き投稿",
+      "display_name": "LakeVillaFarm",
+      "username": "villa_lake",
+      "url": "https://x.com/villa_lake/status/2136380323122577568",
+      "image_url": "https://pbs.twimg.com/media/HaXylBkaoAAfiGZ.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
     },
     {
       "post_id": "2136371497057087968",
@@ -1945,6 +2156,15 @@
       "url": "https://x.com/yajima_en/status/2135741018779889757",
       "image_url": "https://pbs.twimg.com/media/HaOtIaOboAAlwQ3.jpg?name=orig",
       "first_seen": "2026-12-24T00:32:32.042197+00:00"
+    },
+    {
+      "post_id": "2135734570964468059",
+      "text": "画像付き投稿",
+      "display_name": "インド僧",
+      "username": "indozou",
+      "url": "https://x.com/indozou/status/2135734570964468059",
+      "image_url": "https://pbs.twimg.com/media/HaOnRYNbYAEo7nT.jpg?name=orig",
+      "first_seen": "2026-12-26T22:10:25.077767+00:00"
     },
     {
       "post_id": "2135734098715189721",
@@ -3222,204 +3442,6 @@
       "username": "ramune_himiya",
       "url": "https://x.com/ramune_himiya/status/2134246410715549884",
       "image_url": "https://pbs.twimg.com/media/HZ5dokTaMAA-7px.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134245544671486282",
-      "text": "#ブルアカらいぶよいお年をSP\nコハル\nとうとう本性出てきたね",
-      "display_name": "うろで@C109東1ケ45ab(1日目)",
-      "username": "urode_210411",
-      "url": "https://x.com/urode_210411/status/2134245544671486282",
-      "image_url": "https://pbs.twimg.com/media/HZ5c7CkbkAA1eng.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134242480787017738",
-      "text": "急に周年クラスの神機能実装されてやばい",
-      "display_name": "比宮じょーずC109 1日目 東1ア19ab",
-      "username": "ramune_himiya",
-      "url": "https://x.com/ramune_himiya/status/2134242480787017738",
-      "image_url": "https://pbs.twimg.com/media/HZ5aFd0a0AAJDUt.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134242356782403784",
-      "text": "和犬たるものこれくらいはね",
-      "display_name": "伊東",
-      "username": "ito_44_3",
-      "url": "https://x.com/ito_44_3/status/2134242356782403784",
-      "image_url": "https://pbs.twimg.com/media/HYGEBPFaEAA20YY.jpg?name=orig",
-      "first_seen": "2026-12-20T18:40:38.538028+00:00"
-    },
-    {
-      "post_id": "2134239782222131378",
-      "text": "エイヤとドクター",
-      "display_name": "ラピス",
-      "username": "na_tarapisu153",
-      "url": "https://x.com/na_tarapisu153/status/2134239782222131378",
-      "image_url": "https://pbs.twimg.com/media/HZ5XxOxaIAARuvF.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134239672939544622",
-      "text": "笑ってしまった",
-      "display_name": "コガラシの曾孫",
-      "username": "himago000",
-      "url": "https://x.com/himago000/status/2134239672939544622",
-      "image_url": "https://pbs.twimg.com/media/HZ5Xq71aIAAAVr3.jpg?name=orig",
-      "first_seen": "2026-12-20T18:40:38.538028+00:00"
-    },
-    {
-      "post_id": "2134235291267555418",
-      "text": "画像付き投稿",
-      "display_name": "存在しない漫画の1コマbot",
-      "username": "noreal_koma",
-      "url": "https://x.com/noreal_koma/status/2134235291267555418",
-      "image_url": "https://pbs.twimg.com/media/HZ5OubYbwAAMNl9.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134234725242057172",
-      "text": "ついにマミ実装きたぁあああああああああ！！！！\n誰？！",
-      "display_name": "比宮じょーずC109 1日目 東1ア19ab",
-      "username": "ramune_himiya",
-      "url": "https://x.com/ramune_himiya/status/2134234725242057172",
-      "image_url": "https://pbs.twimg.com/media/HZ5TEtvbsAAaxi8.jpg?name=orig",
-      "first_seen": "2026-12-20T18:40:38.538028+00:00"
-    },
-    {
-      "post_id": "2134234142707691824",
-      "text": "肌荒れ酷いのしんどすぎる",
-      "display_name": "イララモモイ",
-      "username": "iroiro_kangae",
-      "url": "https://x.com/iroiro_kangae/status/2134234142707691824",
-      "image_url": "https://pbs.twimg.com/media/HZ1JWwJaQAAHBvi.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134227487077142543",
-      "text": "採用率トップ３を無双するザングース\n#ポケモンチャンピオンズ",
-      "display_name": "真鍋　陽",
-      "username": "manabe822",
-      "url": "https://x.com/manabe822/status/2134227487077142543",
-      "image_url": "https://pbs.twimg.com/media/HZ5L-6QagAAwLdM.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134227249410756713",
-      "text": "『嫁の話にテキトーに生返事しちゃダメ』",
-      "display_name": "しの",
-      "username": "sino_sakisaki",
-      "url": "https://x.com/sino_sakisaki/status/2134227249410756713",
-      "image_url": "https://pbs.twimg.com/media/HZ5KDPEaIAAG_r4.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134226030269534366",
-      "text": "米中露首脳会談のまとめ",
-      "display_name": "スルメデラロチャ",
-      "username": "surumelock",
-      "url": "https://x.com/surumelock/status/2134226030269534366",
-      "image_url": "https://pbs.twimg.com/media/HZ5LJDJboAAgnKz.jpg?name=orig",
-      "first_seen": "2026-12-20T18:40:38.538028+00:00"
-    },
-    {
-      "post_id": "2134218077072187667",
-      "text": "頼りにされてたスぺちゃんのお話再掲",
-      "display_name": "坂崎ふれでぃ",
-      "username": "lunaticmonster",
-      "url": "https://x.com/lunaticmonster/status/2134218077072187667",
-      "image_url": "https://pbs.twimg.com/media/HZ5D8EjboAA5cD9.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134214638497878120",
-      "text": "にせさんじ　Season2\n『Doppel-2434』⑨",
-      "display_name": "わをん：同人誌販売中",
-      "username": "wawon_wwn",
-      "url": "https://x.com/wawon_wwn/status/2134214638497878120",
-      "image_url": "https://pbs.twimg.com/media/HZ5A07CbsAAruix.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134214222326444514",
-      "text": "「クリスマスの忘れられない出来事」その52",
-      "display_name": "しろやぎ秋吾",
-      "username": "siroyagishugo",
-      "url": "https://x.com/siroyagishugo/status/2134214222326444514",
-      "image_url": "https://pbs.twimg.com/media/HZ5AhgVaIAA-uk6.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134214081670431022",
-      "text": "相手を探られる新婚ほやほやの先生",
-      "display_name": "球体X",
-      "username": "Kyutai_X",
-      "url": "https://x.com/Kyutai_X/status/2134214081670431022",
-      "image_url": "https://pbs.twimg.com/media/HZ5AZOvasAAShyE.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134213272245080159",
-      "text": "#ガンダムSEEDFREEDOM",
-      "display_name": "森キノコ★【冬コミ現地委託】詳細はのちほど",
-      "username": "morikinoko8888",
-      "url": "https://x.com/morikinoko8888/status/2134213272245080159",
-      "image_url": "https://pbs.twimg.com/media/HZ4_qWlWYAEwRWX.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134206916201234697",
-      "text": "ヤクザのお仕事。",
-      "display_name": "インド僧@2日目B11ab/ 3日目な15ab",
-      "username": "indozou",
-      "url": "https://x.com/indozou/status/2134206916201234697",
-      "image_url": "https://pbs.twimg.com/media/HZ454QxbAAAklu9.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134198274890567822",
-      "text": "夫が私の漫画の二次創作を描いてくれました\n『言葉の壁』\n#クマとウサギは友達ではいられない",
-      "display_name": "あきら@クマウサ連載中",
-      "username": "damedame_ol",
-      "url": "https://x.com/damedame_ol/status/2134198274890567822",
-      "image_url": "https://pbs.twimg.com/media/HZ4yAOIacAAIeRP.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134149400767455473",
-      "text": "ランダムお絵描きチャットの奇跡",
-      "display_name": "かねひさ和哉 Kazuya Kanehisa",
-      "username": "kane_hisa",
-      "url": "https://x.com/kane_hisa/status/2134149400767455473",
-      "image_url": "https://pbs.twimg.com/media/HZ4FkZXasAAjK7I.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134131939024294110",
-      "text": "嫁ドリームジャーニーのささやかな悩み",
-      "display_name": "オダワラハコネ29日南a27ab",
-      "username": "odawarahakone",
-      "url": "https://x.com/odawarahakone/status/2134131939024294110",
-      "image_url": "https://pbs.twimg.com/media/HZ31kctbwAE4Vro.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134126826297405769",
-      "text": "ドジノア",
-      "display_name": "そんちょう/c109(火)東2ソ23ab",
-      "username": "somsom135",
-      "url": "https://x.com/somsom135/status/2134126826297405769",
-      "image_url": "https://pbs.twimg.com/media/HZmK6enasAACGhs.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134126338302935281",
-      "text": "ふぁんぼ更新しました\n※リンクはプロフィール",
-      "display_name": "比宮じょーずC109 1日目 東1ア19ab",
-      "username": "ramune_himiya",
-      "url": "https://x.com/ramune_himiya/status/2134126338302935281",
-      "image_url": "https://pbs.twimg.com/media/HZ3waVObYAA2mTx.jpg?name=orig",
       "first_seen": "2026-12-19T19:54:28.532906+00:00"
     }
   ]

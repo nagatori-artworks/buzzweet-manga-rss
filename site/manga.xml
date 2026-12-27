@@ -5,7 +5,7 @@
     <link>https://buzzweet.com/manga-tweet/</link>
     <description>Buzzweetの話題の漫画ツイートをまとめる非公式の個人用RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:03:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:01:50 +0000</lastBuildDate>
     <generator>BuzzweetMangaRSS</generator>
     <item>
       <title>読心術を逆手にとって</title>
@@ -175,6 +175,17 @@
       <content:encoded>&lt;p&gt;赤血球｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HadS4Kyb0AA5l7r.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>夢を叶えた少年</title>
+      <link>https://x.com/tomo_yuki2525/status/2136756305809559904</link>
+      <guid isPermaLink="false">buzzweet-x-2136756305809559904</guid>
+      <pubDate>Sat, 26 Dec 2026 09:29:36 +0000</pubDate>
+      <description>ジョンソンともゆき｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>ジョンソンともゆき</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HadIiPNbIAADZhC.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HadIiPNbIAADZhC.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;ジョンソンともゆき｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HadIiPNbIAADZhC.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>にせさんじ　Season2
 『Doppel-2434』⑩</title>
       <link>https://x.com/wawon_wwn/status/2136756002259349964</link>
@@ -266,6 +277,17 @@
       <content:encoded>&lt;p&gt;ヤシン｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Hab3dUwbcAAxD9Q.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
+      <title>画像付き投稿</title>
+      <link>https://x.com/gangan_pixiv/status/2136660270005285133</link>
+      <guid isPermaLink="false">buzzweet-x-2136660270005285133</guid>
+      <pubDate>Sat, 26 Dec 2026 03:08:00 +0000</pubDate>
+      <description>ガンガンpixiv｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>ガンガンpixiv</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HaY4U2EbgAA1Dhl.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HaY4U2EbgAA1Dhl.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;ガンガンpixiv｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaY4U2EbgAA1Dhl.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>ふーんまた水零したんだ</title>
       <link>https://x.com/uryuuminene18/status/2136659685759709504</link>
       <guid isPermaLink="false">buzzweet-x-2136659685759709504</guid>
@@ -275,6 +297,17 @@
       <media:thumbnail url="https://pbs.twimg.com/media/HabwnU8awAAFfvv.jpg?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HabwnU8awAAFfvv.jpg?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;はるみなまう｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabwnU8awAAFfvv.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ヒーローショー</title>
+      <link>https://x.com/kyata_ti666/status/2136658421562896622</link>
+      <guid isPermaLink="false">buzzweet-x-2136658421562896622</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:39 +0000</pubDate>
+      <description>きゃた「きゃたぴランド」連載中｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>きゃた「きゃたぴランド」連載中</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/HabvgepaYAAAGXS.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/HabvgepaYAAAGXS.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;きゃた「きゃたぴランド」連載中｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HabvgepaYAAAGXS.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>銀狼と罰ゲーム(1/4)</title>
@@ -2793,40 +2826,6 @@ HUNTER×HUNTERかよバカがよ</title>
       <media:thumbnail url="https://pbs.twimg.com/media/HZjDmzCaIAAuThl.png?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HZjDmzCaIAAuThl.png?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;伊東｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZjDmzCaIAAuThl.png?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>20コマ漫画</title>
-      <link>https://x.com/horideiyasumi/status/2134291652466663743</link>
-      <guid isPermaLink="false">buzzweet-x-2134291652466663743</guid>
-      <pubDate>Sat, 19 Dec 2026 14:15:57 +0000</pubDate>
-      <description>堀出井靖水／新作漫画毎日投稿｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>堀出井靖水／新作漫画毎日投稿</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZ6Gi8vbEAAh8w_.png?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZ6Gi8vbEAAh8w_.png?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;堀出井靖水／新作漫画毎日投稿｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ6Gi8vbEAAh8w_.png?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>ねこおじ。番外編
-弟子🐱</title>
-      <link>https://x.com/yajima_en/status/2134288125279256780</link>
-      <guid isPermaLink="false">buzzweet-x-2134288125279256780</guid>
-      <pubDate>Sat, 19 Dec 2026 14:01:56 +0000</pubDate>
-      <description>やじま@ねこおじ7｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>やじま@ねこおじ7</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZ6DuqtbkAEaArF.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZ6DuqtbkAEaArF.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;やじま@ねこおじ7｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ6DuqtbkAEaArF.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>画像付き投稿</title>
-      <link>https://x.com/noreal_koma/status/2134274811308466686</link>
-      <guid isPermaLink="false">buzzweet-x-2134274811308466686</guid>
-      <pubDate>Sat, 19 Dec 2026 13:09:02 +0000</pubDate>
-      <description>存在しない漫画の1コマbot｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>存在しない漫画の1コマbot</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HZ53kIqasAAgbAm.png?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HZ53kIqasAAgbAm.png?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;存在しない漫画の1コマbot｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HZ53kIqasAAgbAm.png?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
   "anchor_id": "2136670635090927969",
-  "last_full_scan_jst": "2026-12-27",
+  "last_full_scan_jst": "2026-12-28",
   "seen_ids": [
     "2136670635090927969",
     "2136952700721922222",
@@ -19,6 +19,7 @@
     "2136771279818731628",
     "2136768423862694399",
     "2136767678220255625",
+    "2136756305809559904",
     "2136756002259349964",
     "2136755728933085322",
     "2136753848526270839",
@@ -26,8 +27,10 @@
     "2136749199039570294",
     "2136380323122577568",
     "2136727462788870425",
+    "2136660270005285133",
     "2136667355417923910",
     "2136659685759709504",
+    "2136658421562896622",
     "2136653475119313112",
     "2136640567543202040",
     "2136620383663182126",
@@ -1337,6 +1340,15 @@
       "first_seen": "2026-12-26T22:10:25.077767+00:00"
     },
     {
+      "post_id": "2136756305809559904",
+      "text": "夢を叶えた少年",
+      "display_name": "ジョンソンともゆき",
+      "username": "tomo_yuki2525",
+      "url": "https://x.com/tomo_yuki2525/status/2136756305809559904",
+      "image_url": "https://pbs.twimg.com/media/HadIiPNbIAADZhC.jpg?name=orig",
+      "first_seen": "2026-12-27T17:01:50.525354+00:00"
+    },
+    {
       "post_id": "2136756002259349964",
       "text": "にせさんじ　Season2\n『Doppel-2434』⑩",
       "display_name": "わをん：同人誌販売中",
@@ -1409,6 +1421,15 @@
       "first_seen": "2026-12-26T11:09:51.222914+00:00"
     },
     {
+      "post_id": "2136660270005285133",
+      "text": "画像付き投稿",
+      "display_name": "ガンガンpixiv",
+      "username": "gangan_pixiv",
+      "url": "https://x.com/gangan_pixiv/status/2136660270005285133",
+      "image_url": "https://pbs.twimg.com/media/HaY4U2EbgAA1Dhl.jpg?name=orig",
+      "first_seen": "2026-12-27T17:01:50.525354+00:00"
+    },
+    {
       "post_id": "2136659685759709504",
       "text": "ふーんまた水零したんだ",
       "display_name": "はるみなまう",
@@ -1416,6 +1437,15 @@
       "url": "https://x.com/uryuuminene18/status/2136659685759709504",
       "image_url": "https://pbs.twimg.com/media/HabwnU8awAAFfvv.jpg?name=orig",
       "first_seen": "2026-12-26T22:10:25.077767+00:00"
+    },
+    {
+      "post_id": "2136658421562896622",
+      "text": "ヒーローショー",
+      "display_name": "きゃた「きゃたぴランド」連載中",
+      "username": "kyata_ti666",
+      "url": "https://x.com/kyata_ti666/status/2136658421562896622",
+      "image_url": "https://pbs.twimg.com/media/HabvgepaYAAAGXS.jpg?name=orig",
+      "first_seen": "2026-12-27T17:01:50.525354+00:00"
     },
     {
       "post_id": "2136653475119313112",
@@ -3423,33 +3453,6 @@
       "url": "https://x.com/ito_44_3/status/2134415984048157063",
       "image_url": "https://pbs.twimg.com/media/HZjDmzCaIAAuThl.png?name=orig",
       "first_seen": "2026-12-20T12:42:02.138265+00:00"
-    },
-    {
-      "post_id": "2134291652466663743",
-      "text": "20コマ漫画",
-      "display_name": "堀出井靖水／新作漫画毎日投稿",
-      "username": "horideiyasumi",
-      "url": "https://x.com/horideiyasumi/status/2134291652466663743",
-      "image_url": "https://pbs.twimg.com/media/HZ6Gi8vbEAAh8w_.png?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134288125279256780",
-      "text": "ねこおじ。番外編\n弟子🐱",
-      "display_name": "やじま@ねこおじ7",
-      "username": "yajima_en",
-      "url": "https://x.com/yajima_en/status/2134288125279256780",
-      "image_url": "https://pbs.twimg.com/media/HZ6DuqtbkAEaArF.jpg?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
-    },
-    {
-      "post_id": "2134274811308466686",
-      "text": "画像付き投稿",
-      "display_name": "存在しない漫画の1コマbot",
-      "username": "noreal_koma",
-      "url": "https://x.com/noreal_koma/status/2134274811308466686",
-      "image_url": "https://pbs.twimg.com/media/HZ53kIqasAAgbAm.png?name=orig",
-      "first_seen": "2026-12-19T19:54:28.532906+00:00"
     }
   ]
 }

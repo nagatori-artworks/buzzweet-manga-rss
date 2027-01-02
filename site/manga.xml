@@ -5,7 +5,7 @@
     <link>https://buzzweet.com/manga-tweet/</link>
     <description>Buzzweetの話題の漫画ツイートをまとめる非公式の個人用RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:54:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:51:45 +0000</lastBuildDate>
     <generator>BuzzweetMangaRSS</generator>
     <item>
       <title>元日から情報量が多すぎるモーリス
@@ -43,6 +43,18 @@
       <media:thumbnail url="https://pbs.twimg.com/media/Ha4G3dgagAEuljJ.jpg?name=orig" />
       <media:content url="https://pbs.twimg.com/media/Ha4G3dgagAEuljJ.jpg?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;ヤシン｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Ha4G3dgagAEuljJ.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>新年あけましておめでとうございます！！
+本年もたくさん漫画を描いていきますので、みなさまどうぞよろしくお願いいたします🫶</title>
+      <link>https://x.com/damedame_ol/status/2138651861624484212</link>
+      <guid isPermaLink="false">buzzweet-x-2138651861624484212</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:52 +0000</pubDate>
+      <description>あきら@クマウサ連載中｜Buzzweet 漫画ツイートRSS</description>
+      <dc:creator>あきら@クマウサ連載中</dc:creator>
+      <media:thumbnail url="https://pbs.twimg.com/media/Ha4Eh0ZbAAAV4g3.jpg?name=orig" />
+      <media:content url="https://pbs.twimg.com/media/Ha4Eh0ZbAAAV4g3.jpg?name=orig" medium="image" />
+      <content:encoded>&lt;p&gt;あきら@クマウサ連載中｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/Ha4Eh0ZbAAAV4g3.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>明けましておめでとうございます！
@@ -2826,17 +2838,6 @@ https://www.amazon.co.jp/dp/B0HXCX37TX?ref=cm_sw_r_ffobk_cp_ud_dp_WSEC4CN6KFZRAE
       <media:thumbnail url="https://pbs.twimg.com/media/HaTUF9BaEAAnPBg.png?name=orig" />
       <media:content url="https://pbs.twimg.com/media/HaTUF9BaEAAnPBg.png?name=orig" medium="image" />
       <content:encoded>&lt;p&gt;福田ナオ絵C109(木)西1つ15a｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTUF9BaEAAnPBg.png?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>メリークリスマス</title>
-      <link>https://x.com/uryuuminene18/status/2136062331000098985</link>
-      <guid isPermaLink="false">buzzweet-x-2136062331000098985</guid>
-      <pubDate>Thu, 24 Dec 2026 11:32:00 +0000</pubDate>
-      <description>はるみなまう｜Buzzweet 漫画ツイートRSS</description>
-      <dc:creator>はるみなまう</dc:creator>
-      <media:thumbnail url="https://pbs.twimg.com/media/HaTRQdIbQAA--sU.jpg?name=orig" />
-      <media:content url="https://pbs.twimg.com/media/HaTRQdIbQAA--sU.jpg?name=orig" medium="image" />
-      <content:encoded>&lt;p&gt;はるみなまう｜Buzzweet 漫画ツイートRSS&lt;/p&gt;&lt;p&gt;&lt;img src="https://pbs.twimg.com/media/HaTRQdIbQAA--sU.jpg?name=orig" alt="投稿画像" /&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
